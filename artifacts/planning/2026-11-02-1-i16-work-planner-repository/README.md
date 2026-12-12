@@ -21,33 +21,61 @@ It matters because the skill's history, pull requests and planning have shared a
 | [Review](review.md) | Each review finding on E04 to E07 and the initiative that carries them, with its resolution |
 | [Dependency report](dependencies.txt) | The dependency, joins, contention and priority report over all eight epics |
 | [E00 W00](e00/w00.md) | Skill history extracted into `main`, unchanged |
+| [E00 W00 inventory](e00/w00.files.json) | Exact branch-qualified files |
 | [E00 W01](e00/w01.md) | Long-lived branches stated |
+| [E00 W01 inventory](e00/w01.files.json) | Exact branch-qualified files |
 | [E01 W01](e01/w01.md) | Deploy checks out submodules |
+| [E01 W01 inventory](e01/w01.files.json) | Exact branch-qualified files |
 | [E01 W02](e01/w02.md) | Update checks out submodules |
+| [E01 W02 inventory](e01/w02.files.json) | Exact branch-qualified files |
 | [E01 W03](e01/w03.md) | prosiform workspace links the skill |
+| [E01 W03 inventory](e01/w03.files.json) | Exact branch-qualified files |
 | [E01 W04](e01/w04.md) | Plain copy removed from the template |
+| [E01 W04 inventory](e01/w04.files.json) | Exact branch-qualified files |
 | [E02 W01](e02/w01.md) | Scripts named relative to the skill |
+| [E02 W01 inventory](e02/w01.files.json) | Exact branch-qualified files |
 | [E02 W02](e02/w02.md) | Shared check run from the root |
+| [E02 W02 inventory](e02/w02.files.json) | Exact branch-qualified files |
 | [E03 W01](e03/w01.md) | Priority Number field on every board |
+| [E03 W01 inventory](e03/w01.files.json) | Exact branch-qualified files |
 | [E03 W02](e03/w02.md) | Board Queue reads the Priority field |
+| [E03 W02 inventory](e03/w02.files.json) | Exact branch-qualified files |
 | [E03 W03](e03/w03.md) | Planning sets the Priority field |
+| [E03 W03 inventory](e03/w03.files.json) | Exact branch-qualified files |
 | [E03 W04](e03/w04.md) | prosiform pins a skill reading the field |
+| [E03 W04 inventory](e03/w04.files.json) | Exact branch-qualified files |
 | [E03 W05](e03/w05.md) | Priority labels deleted, delivered by the listing it records |
+| [E03 W05 inventory](e03/w05.files.json) | Exact branch-qualified files |
 | [E04 W01](e04/w01.md) | Bootstrap and link rules stated |
+| [E04 W01 inventory](e04/w01.files.json) | Exact branch-qualified files |
 | [E04 W02](e04/w02.md) | Operator and budget rules stated |
+| [E04 W02 inventory](e04/w02.files.json) | Exact branch-qualified files |
 | [E05 W01](e05/w01.md) | Each check defined in the shared guide |
+| [E05 W01 inventory](e05/w01.files.json) | Exact branch-qualified files |
 | [E05 W02](e05/w02.md) | Prose names each check by link |
+| [E05 W02 inventory](e05/w02.files.json) | Exact branch-qualified files |
 | [E05 W03](e05/w03.md) | Check reports a check named by path |
+| [E05 W03 inventory](e05/w03.files.json) | Exact branch-qualified files |
 | [E06 W01](e06/w01.md) | Work Planner links named by section |
+| [E06 W01 inventory](e06/w01.files.json) | Exact branch-qualified files |
 | [E06 W02](e06/w02.md) | Modes named in passing as text |
+| [E06 W02 inventory](e06/w02.files.json) | Exact branch-qualified files |
 | [E06 W03](e06/w03.md) | Hand-offs dispatched, conditional reads deferred |
+| [E06 W03 inventory](e06/w03.files.json) | Exact branch-qualified files |
 | [E07 W01](e07/w01.md) | Entry point routes to a compiled mode |
+| [E07 W01 inventory](e07/w01.files.json) | Exact branch-qualified files |
 | [E07 W02](e07/w02.md) | Content grain reviewed and its rubric stated |
+| [E07 W02 inventory](e07/w02.files.json) | Exact branch-qualified files |
 | [E07 W03](e07/w03.md) | Every mode compiled within budget |
+| [E07 W03 inventory](e07/w03.files.json) | Exact branch-qualified files |
 | [E07 W04](e07/w04.md) | Bundle sizes compared against baseline, delivered by the comparison it records |
+| [E07 W04 inventory](e07/w04.files.json) | Exact branch-qualified files |
 | [E07 W05](e07/w05.md) | Check reports link scope and mode reach |
+| [E07 W05 inventory](e07/w05.files.json) | Exact branch-qualified files |
 | [E07 W06](e07/w06.md) | Check compiles each mode under budget |
+| [E07 W06 inventory](e07/w06.files.json) | Exact branch-qualified files |
 | [E07 W07](e07/w07.md) | Each mode compiles against stubbed artifacts and protocols |
+| [E07 W07 inventory](e07/w07.files.json) | Exact branch-qualified files |
 
 ## Links
 
