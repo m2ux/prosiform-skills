@@ -114,3 +114,4 @@ Planning decisions taken from them:
 - **E06 serves AC7.** E06's declaration row makes each mode compile, so E06's Coverage cites AC7 beside E07's.
 - **The rubric is its own row.** E07 W02 is the grain review, delivered by the report this record holds, and W08 states the rubric and Revise Mode's check on `main` (user). W08 depends on W02 and stands last, so no row is renumbered.
 - **Bundles outside the checkout.** `pf` writes its run folder into the working directory, so E07 W01's instruction names an output folder outside the project.
+- **Hot-fixes after the extraction.** workflow-server F36 (#1761) and F37 (#1762) change the skill's mode prose and wait for E00 W00; they are delivered on prosiform-skills, so the extraction's precondition holds once F32, F34 and F35 merge (user).
