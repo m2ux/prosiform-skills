@@ -31,7 +31,7 @@ Every epic criterion is delivered by a task row, as each epic's Coverage column 
 Ranked, the first most threatening the goal.
 
 1. **prosiform between link and removal.** prosiform's link must merge before the template's removal, or its next template update leaves it with no skill. The removal row depends on the link row; prosiform's own update timing is its owner's.
-2. **Pull requests in flight at the extraction.** Four are open against the kept paths on workflow-server's `workspace`, each delivering a hot-fix on board 17, F32 to F35. E00 W00 extracts only once none is open, decision 32.
+2. **Pull requests in flight at the extraction.** Three are open against the kept paths on workflow-server's `workspace`, each delivering a hot-fix on board 17: F32, F34 and F35. E00 W00 extracts only once none is open, decision 32.
 3. **The prosiform release moves.** OQ1 holds a floor, v0.47.0, and prosiform releases most days; a later release may change a mark or a warning. The pin is one rule of the guide, moved deliberately, and E04 does not start until it is chosen.
 4. **Checkouts before the scripts reach them.** A prosiform checkout that pulls the link without the template's submodule checkout has an empty submodule. The link's pull request merges the template's script change first.
 5. **Other forks of the template.** A workspace other than prosiform's loses work-planner at its next template update. The initiative's Non-Goals state that the template ships no work-planner.
