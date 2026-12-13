@@ -161,8 +161,13 @@ Review Initiative Goal over the saved initiative and its eight epics, against th
 
 `format.py` reports nothing to fix, apply or decide on the initiative or any epic, as drafts and as saved; `deps.py` reports no problem; each saved body equals its draft. No content or structural finding remains. OQ1 stands on E04.
 
+### After the Cycle
+
+- **R4-21. Two evidence revisions.**  Minor.
+  - Problem: E01, E03 and E05 cited `785a5ee8c`, where E03 placed the `RANK` pattern in `board-queue.py`; at head it stands in `priority.py` line 5.
+  - Resolution: each cited line re-read at `829410598` and every citation moved there; E05's check citation names the line that strips code spans. `format.py` and `deps.py` report nothing. Applied.
+
 ### Recorded, Not Changed
 
-- E01, E03 and E05 cite `785a5ee8c`, as decision 31 states.
 - The inventories of rows bounded by `work-planner/**/*.md` name one file each, so the contention report understates those rows; each row's Analysis lists its files.
 - E07 AC10 and AC11 each join two conditions; Plan Mode's delivery preparation splits them.

@@ -39,8 +39,7 @@ Ranked, the first most threatening the goal.
 7. **workflow-canon's stale command.** `skills/workflow-canon/references/revise-mode.md` still runs the check and a test suite over `skills/work-planner`, which the template no longer holds. The initiative's Non-Goals keep it.
 8. **The check needs `pf` wherever it runs.** Once E07's compile run lands, a host without `pf` at the guide's release gets a finding rather than a clean report, by design: an absent instrument never passes silently.
 9. **Inventories of wide rows.** A row bounded by `work-planner/**/*.md` declares one file, so the contention report understates it. Each such row's Analysis lists its files, and the dependency check runs again when an inventory changes.
-10. **Two evidence revisions.** E01, E03 and E05 cite `785a5ee8c`; the other bodies cite `829410598`. Both resolve.
-11. **Record of where skill changes go.** md-composer's agent memory states that skill changes go to workflow-server's `workspace`. After the cutover, work-planner changes go to prosiform-skills' `main`.
+10. **Record of where skill changes go.** md-composer's agent memory states that skill changes go to workflow-server's `workspace`. After the cutover, work-planner changes go to prosiform-skills' `main`.
 
 ## Outside Threats
 

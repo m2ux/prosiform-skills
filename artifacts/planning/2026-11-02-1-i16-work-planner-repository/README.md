@@ -14,7 +14,9 @@ It matters because the skill's history, pull requests and planning have shared a
 | --- | --- |
 | [I16 body](bodies/i16.md) | Initiative body with derived epic dependencies |
 | [E00 body](bodies/e00.md) | Skill Cutover body |
+| [E01 body](bodies/e01.md) | Workspace Linkage body |
 | [E02 body](bodies/e02.md) | Skill Refactor body, scripts named through the skill's folder |
+| [E03 body](bodies/e03.md) | Priority Field body |
 | [E04 body](bodies/e04.md) | Shared Prosiform Rules body, with the four operators, the allowed warnings and the pinned release |
 | [E05 body](bodies/e05.md) | Check Definitions body with its confirmed joined unit |
 | [E06 body](bodies/e06.md) | Work Planner Links body, with its declaration row |

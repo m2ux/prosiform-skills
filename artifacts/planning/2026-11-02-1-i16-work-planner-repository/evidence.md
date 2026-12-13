@@ -65,7 +65,7 @@ Measurements behind the Problems of I16, E02, E04, E06 and E07 as they now stand
 | Name | Revision | Note |
 | --- | --- | --- |
 | Head | workflow-server `8294105986d2524f29eaa5df0c099cc557e3fa46` (origin/workspace, 2026-12-12) | The evidence revision. Exported with `git archive`. |
-| Earlier evidence revision | `785a5ee8c` | Still cited by E01, E03 and E05. |
+| Earlier evidence revision | `785a5ee8c` | The 2 November measurements above; no body cites it. |
 | Earlier baseline candidate | `ed508443` | Measured for the baseline decision; not the baseline. |
 
 ### Instrument
