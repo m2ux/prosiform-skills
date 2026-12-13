@@ -64,9 +64,11 @@ The user holds the version undecided while prosiform is under heavy revision. Bo
 
 The pin is v0.24.0 or later (user, 9 November 2026): on `pf` 0.23.0, SKILL.md and eight of ten modes fail an internal no-accidental-expansion check that [prosiform#703](https://github.com/m2ux/prosiform/issues/703) (F09) fixes, released as `contract/v0.24.0` and `python/v0.24.0` on 9 November 2026. No epic waits on a hot-fix, so this open question is what holds E04 and E07.
 
+The floor is v0.47.0 (user, 13 December 2026, decision 27). E04 alone carries the question; E07 reads the release the guide names.
+
 ### OQ2. Baseline Revision
 
-The baseline E07's bundle-size comparison measures against. Settled before E07 starts.
+The baseline E07's bundle-size comparison measures against. Settled as A on 13 December 2026, decision 28.
 
 - **A.** The extraction commit on prosiform-skills' `main`, cut from workflow-server's `workspace` head once I17's Pre-Cutover Fixes epic closes.
 - **B.** workflow-server `ed508443`, whose Work Planner markdown equals md-composer `93dad5b9`; md-composer `93dad5b9` is not a workflow-server object.
@@ -90,3 +92,24 @@ A trial on a copy of the skill, `prosiform: {}` on each of its 59 documents unde
 - **Analysis, then planned changes.** The report lives in this record; each confirmed split, merge or move becomes an E07 row ahead of W03, the budget fit (user).
 - **After the links, before the fit.** E07 W02 depends on E06:W03, so it measures links as E06 leaves them, and W03 depends on W02. The grain review takes W02 and the rows after it move up one, so each task depends only on earlier ones (user).
 - **A rubric for Work Planner.** The measures, thresholds and verdict rules are stated in `work-planner/references/grain-rubric.md`, and Revise Mode holds each new or changed protocol and artifact to it. The rubric is Work Planner's own, since its structure is not necessarily shared by other skills; the shared guidelines gain no grain rule (user).
+
+## Review Cycle, 13 December 2026
+
+A four-pass review of the saved plan against the skill at workflow-server `829410598` and `pf` 0.47.0. Each decision is the user's unless marked.
+
+25. **Operators.** `⇉` marks a hand-off to a sub-agent, `→` a run of another mode by the same agent, `¬` a conditional read and `↳` a composed section; E04 states all four. `⫽` is written nowhere, because `pf` 0.47.0 refuses it. This replaces the operator wording of clause G2 in decision 12.
+26. **Allowed warnings.** A mode compiles with no warning but those the shared guide's budget rule names: `W_RESOURCE_PORTABILITY`, which every mode raises by linking a script, and `W_SUBST_USED` under a stub preset. This replaces "no warnings" in clause G1.
+27. **Prosiform release.** OQ1 stays open with its floor at v0.47.0; the exact release is chosen when E04 starts. The pin has one home, a rule of `guidelines.md`, and the shared check compares `pf`'s version with it, since the profile carries no version. This amends decision 18.
+28. **Baseline.** The baseline of E07's comparison is the commit that first publishes the skill on prosiform-skills' `main`. It declares no `prosiform`, so it is compiled from a copy whose every document declares an empty one. This settles decision 17 and OQ2.
+29. **No reading trials.** E07 W08, its AC12, its Proposal bullet and its reference leave the epic. The reading-route harness left workflow-server's `workspace` at `bdb2f4523`, and m2ux/prosiform#771 scores the same three requests. I16's Non-Goals state it.
+30. **Commands run from the workspace.** A command names its script as `<skill>/scripts/<name>.py`, Conventions define `<skill>` as the folder holding `SKILL.md`, and every command runs from `<workspace>`. The skill's folder, reached through the link, sits inside the prosiform-skills submodule, where `gh` and `git` resolve that repository. This replaces decision 7.
+31. **Evidence refreshed.** The Problems of I16, E02, E04, E06 and E07 cite workflow-server `829410598` under `pf` 0.47.0. E01, E03 and E05 keep their citations of `785a5ee8c`, which still resolve.
+32. **No work in flight at the extraction.** E00 W00 extracts only while no pull request changing a kept path is open on workflow-server's `workspace`. Four are open: #1469, #1653, #1719 and #1720. Each takes a hot-fix issue on board 17.
+33. **Declaration first.** E06 W00 declares `prosiform` on every document a mode reaches, before any link changes, so E06's rows are checked against compiled bundles. E07 W01 keeps the entry point's routing alone.
+
+Planning decisions taken from them:
+
+- **AC16 split.** I16's AC16 held two conditions; the second is AC17, and E07's Coverage cites both.
+- **AC14's instrument.** A read of the guide's Checks section observes each definition; the check observes the bare paths.
+- **E06 serves AC7.** E06's declaration row makes each mode compile, so E06's Coverage cites AC7 beside E07's.
+- **Bundles outside the checkout.** `pf` writes its run folder into the working directory, so E07 W01's instruction names an output folder outside the project.

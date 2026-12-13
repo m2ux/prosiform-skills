@@ -13,12 +13,17 @@ It matters because the skill's history, pull requests and planning have shared a
 | Artifact | What it holds |
 | --- | --- |
 | [I16 body](bodies/i16.md) | Initiative body with derived epic dependencies |
+| [E00 body](bodies/e00.md) | Skill Cutover body |
+| [E02 body](bodies/e02.md) | Skill Refactor body, scripts named through the skill's folder |
+| [E04 body](bodies/e04.md) | Shared Prosiform Rules body, with the four operators, the allowed warnings and the pinned release |
 | [E05 body](bodies/e05.md) | Check Definitions body with its confirmed joined unit |
+| [E06 body](bodies/e06.md) | Work Planner Links body, with its declaration row |
+| [E07 body](bodies/e07.md) | Use Through Prosiform body |
 | [Decisions](decisions.md) | The user's decisions, the planning decisions taken from them, and the proposed order |
 | [Goal trace](goal-trace.md) | Each goal clause traced to its criteria and epics, the ranked gaps and the outside threats |
 | [Pair decisions](joins.md) | The rows kept as separate pieces of work, and why |
-| [Evidence](evidence.md) | Revisions, the `pf` instrument, bundle sizes per mode, link counts and check callers behind E04 to E07 |
-| [Review](review.md) | Each review finding on E04 to E07 and the initiative that carries them, with its resolution |
+| [Evidence](evidence.md) | Revisions, the `pf` instrument, bundle sizes per mode, link counts and check callers behind E04 to E07, measured on 2 November and again on 13 December 2026 |
+| [Review](review.md) | Each review finding on the initiative and its epics, with its resolution, through the four-pass cycle of 13 December 2026 |
 | [Dependency report](dependencies.txt) | The dependency, joins, contention and priority report over all eight epics |
 | [E00 W00](e00/w00.md) | Skill history extracted into `main`, unchanged |
 | [E00 W00 inventory](e00/w00.files.json) | Exact branch-qualified files |
@@ -32,7 +37,7 @@ It matters because the skill's history, pull requests and planning have shared a
 | [E01 W03 inventory](e01/w03.files.json) | Exact branch-qualified files |
 | [E01 W04](e01/w04.md) | Plain copy removed from the template |
 | [E01 W04 inventory](e01/w04.files.json) | Exact branch-qualified files |
-| [E02 W01](e02/w01.md) | Scripts named relative to the skill |
+| [E02 W01](e02/w01.md) | Scripts named through the skill's folder |
 | [E02 W01 inventory](e02/w01.files.json) | Exact branch-qualified files |
 | [E02 W02](e02/w02.md) | Shared check run from the root |
 | [E02 W02 inventory](e02/w02.files.json) | Exact branch-qualified files |
@@ -48,7 +53,7 @@ It matters because the skill's history, pull requests and planning have shared a
 | [E03 W05 inventory](e03/w05.files.json) | Exact branch-qualified files |
 | [E04 W01](e04/w01.md) | Bootstrap and link rules stated |
 | [E04 W01 inventory](e04/w01.files.json) | Exact branch-qualified files |
-| [E04 W02](e04/w02.md) | Operator and budget rules stated |
+| [E04 W02](e04/w02.md) | Operator, budget and release rules stated |
 | [E04 W02 inventory](e04/w02.files.json) | Exact branch-qualified files |
 | [E05 W01](e05/w01.md) | Each check defined in the shared guide |
 | [E05 W01 inventory](e05/w01.files.json) | Exact branch-qualified files |
@@ -56,11 +61,13 @@ It matters because the skill's history, pull requests and planning have shared a
 | [E05 W02 inventory](e05/w02.files.json) | Exact branch-qualified files |
 | [E05 W03](e05/w03.md) | Check reports a check named by path |
 | [E05 W03 inventory](e05/w03.files.json) | Exact branch-qualified files |
+| [E06 W00](e06/w00.md) | Every document declares prosiform |
+| [E06 W00 inventory](e06/w00.files.json) | Exact branch-qualified files |
 | [E06 W01](e06/w01.md) | Work Planner links named by section |
 | [E06 W01 inventory](e06/w01.files.json) | Exact branch-qualified files |
 | [E06 W02](e06/w02.md) | Modes named in passing as text |
 | [E06 W02 inventory](e06/w02.files.json) | Exact branch-qualified files |
-| [E06 W03](e06/w03.md) | Hand-offs dispatched, conditional reads deferred |
+| [E06 W03](e06/w03.md) | Hand-offs marked, conditional reads deferred |
 | [E06 W03 inventory](e06/w03.files.json) | Exact branch-qualified files |
 | [E07 W01](e07/w01.md) | Entry point routes to a compiled mode |
 | [E07 W01 inventory](e07/w01.files.json) | Exact branch-qualified files |
@@ -92,5 +99,5 @@ It matters because the skill's history, pull requests and planning have shared a
 | Use Through Prosiform | [I16:E07](https://github.com/m2ux/prosiform-skills/issues/9) |
 | Carried-over issue | [m2ux/workflow-server#1595](https://github.com/m2ux/workflow-server/issues/1595) |
 | Source of the prosiform evidence | [m2ux/workflow-server#1427](https://github.com/m2ux/workflow-server/issues/1427) |
-| Prosiform at the measured revision | [m2ux/prosiform@23882b7d](https://github.com/m2ux/prosiform/tree/23882b7d) |
+| Prosiform at the measured release | [m2ux/prosiform python/v0.47.0](https://github.com/m2ux/prosiform/tree/f3df36b63e9fa07f889291181790d5b1b5e2c481) |
 | Board | [Process: How Work Is Planned and Delivered](https://github.com/users/m2ux/projects/17) |

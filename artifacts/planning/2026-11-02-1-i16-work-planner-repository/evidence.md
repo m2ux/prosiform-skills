@@ -55,3 +55,60 @@ Counted at head by a script reading every Work Planner markdown file outside fen
 ## Bare Check Paths
 
 At head, the only prose naming a check script by a code span is `skills/guidelines.md` line 198. Two further code spans name a `.py` file as an example rather than a check: Work Planner `guidelines.md` line 175 and `artifacts/work-item.md` line 62.
+
+## Refresh, 13 December 2026
+
+Measurements behind the Problems of I16, E02, E04, E06 and E07 as they now stand.
+
+### Revisions
+
+| Name | Revision | Note |
+| --- | --- | --- |
+| Head | workflow-server `8294105986d2524f29eaa5df0c099cc557e3fa46` (origin/workspace, 2026-12-12) | The evidence revision. Exported with `git archive`. |
+| Earlier evidence revision | `785a5ee8c` | Still cited by E01, E03 and E05. |
+| Earlier baseline candidate | `ed508443` | Measured for the baseline decision; not the baseline. |
+
+### Instrument
+
+- `pf -v` reports `pf 0.47.0 (prosiform-markdown)`, installed at `/usr/bin/pf`; the release is `python/v0.47.0`, m2ux/prosiform `f3df36b6`.
+- `pf` refuses an entry that declares no `prosiform`, so each tree is compiled from a copy whose every Markdown document, tests aside, declares `prosiform: {}`.
+- Command, from the copy's root: `pf -d json --budget output-bytes=8000000 -o <dir> work-planner/modes/<mode>-mode.md`.
+- Default `output-bytes` budget: 262144.
+- `⫽` is refused, `→` and `↳` are operators, and the profile carries no version.
+
+### Bundle Sizes
+
+| Mode | `ed508443` | `785a5ee8c` | Head `829410598` | Over 262144 at head |
+| --- | --- | --- | --- | --- |
+| deliver | 335398 | 336243 | 445258 | yes |
+| plan | 305572 | 311473 | 395688 | yes |
+| standup | 268152 | 274051 | 371478 | yes |
+| advance | 291687 | 297396 | 367660 | yes |
+| sync | 258496 | 264395 | 359697 | yes |
+| align | 209795 | 215521 | 300136 | yes |
+| understand | 119507 | 119507 | 264866 | yes |
+| hoist | 216579 | 222303 | 243448 | no |
+| propose | 56783 | 56783 | 230403 | no |
+| revise | 47529 | 47529 | fails | |
+
+- Every successful compile raises `W_RESOURCE_PORTABILITY` and no other diagnostic.
+- At head, Revise Mode and SKILL.md fail with `E_TARGET_NOT_FOUND`: `work-planner/guidelines.md:155` links `#input-contract`, which no heading carries.
+- At `785a5ee8c`, SKILL.md compiles to 388241 bytes.
+
+### Links
+
+Counted at head by a script reading every Work Planner Markdown file outside fenced blocks and code spans:
+
+- 68 Markdown documents; 2562 internal links; 173 name a whole file, and 121 of those targets carry a heading below their title.
+- 21 links name a mode file: 10 in SKILL.md's Modes list, 9 in steps of Advance, Deliver, Plan, Standup and Sync, and 2 in the test README.
+- No mode holds a Prerequisites section.
+- 0 links open with an operator.
+- 58 occurrences of `skills/work-planner` in 25 of the skill's files.
+
+### Outside State
+
+- workflow-server I17 and its three epics are closed, the last on 11 November 2026.
+- workflow-server has four open pull requests against `workspace` changing skill files: #1469, #1653, #1719 and #1720. Board 17 holds no pull request.
+- `test_reading_routes.py` and `reading-captures.json` left `workspace` at `bdb2f4523` on 12 November 2026.
+- workflow-server's shared guide states at `guidelines.md` line 125 that SKILL.md is the compilation entry.
+- Board 17's Priority field is a single-select, and no I16 item carries a `priority:` label.
