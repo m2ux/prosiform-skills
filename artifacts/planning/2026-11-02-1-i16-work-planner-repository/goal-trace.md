@@ -21,8 +21,8 @@ The goal clauses are the user's decisions recorded in [decisions](decisions.md).
 | G3: the shared check enforces them over every skill it runs over | AC13 | E07 | E07 AC4, AC5, AC6, AC7 | Decision 12, G3; decision 15 |
 | G4: each check is defined where prose names it | AC14 | E05 | E05 AC1, AC2, AC3, AC4 | Decision 12, G4 |
 | Each mode compiles against stubs of what it links | AC15 | E07 | E07 AC9 | Prosiform Adoption, 9 November |
-| The skill's units are cut to a stated grain | AC16 | E07 | E07 AC10 | Content Grain, 9 November |
-| Revise Mode holds later units to that grain | AC17 | E07 | E07 AC11 | Content Grain, 9 November |
+| The skill's units are cut to a stated grain | AC16 | E07 | E07 AC10, AC11, AC12 | Content Grain, 9 November |
+| Revise Mode holds later units to that grain | AC17 | E07 | E07 AC13 | Content Grain, 9 November |
 
 Every epic criterion is delivered by a task row, as each epic's Coverage column shows and `format.py` reports.
 

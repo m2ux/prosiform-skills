@@ -112,4 +112,5 @@ Planning decisions taken from them:
 - **AC16 split.** I16's AC16 held two conditions; the second is AC17, and E07's Coverage cites both.
 - **AC14's instrument.** A read of the guide's Checks section observes each definition; the check observes the bare paths.
 - **E06 serves AC7.** E06's declaration row makes each mode compile, so E06's Coverage cites AC7 beside E07's.
+- **The rubric is its own row.** E07 W02 is the grain review, delivered by the report this record holds, and W08 states the rubric and Revise Mode's check on `main` (user). W08 depends on W02 and stands last, so no row is renumbered.
 - **Bundles outside the checkout.** `pf` writes its run folder into the working directory, so E07 W01's instruction names an output folder outside the project.

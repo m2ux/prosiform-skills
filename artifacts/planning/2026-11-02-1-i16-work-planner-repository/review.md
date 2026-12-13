@@ -167,7 +167,11 @@ Review Initiative Goal over the saved initiative and its eight epics, against th
   - Problem: E01, E03 and E05 cited `785a5ee8c`, where E03 placed the `RANK` pattern in `board-queue.py`; at head it stands in `priority.py` line 5.
   - Resolution: each cited line re-read at `829410598` and every citation moved there; E05's check citation names the line that strips code spans. `format.py` and `deps.py` report nothing. Applied.
 
+- **R4-22. E07 AC10 and AC11 each joined two conditions.**  Minor.
+  - Problem: issue-body.md Shared Acceptance Criteria, "Each criterion states a single condition that holds or does not."
+  - Resolution: the second condition of each stands at the end of the list as AC12 and AC13, two criteria added. `format.py` then reported "W02: delivers 4 criteria; split it into tasks one pull request each can deliver", so the rubric and Revise Mode's check are W08, one row added, and W02 is the review alone, delivered by its report (user). Applied.
+
 ### Recorded, Not Changed
 
 - The inventories of rows bounded by `work-planner/**/*.md` name one file each, so the contention report understates those rows; each row's Analysis lists its files.
-- E07 AC10 and AC11 each join two conditions; Plan Mode's delivery preparation splits them.
+- deps.py advises that E07:W08 can start before E07:W07 yet is numbered after it. W08 stands last so that no row is renumbered (user).

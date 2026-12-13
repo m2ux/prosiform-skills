@@ -73,7 +73,7 @@ It matters because the skill's history, pull requests and planning have shared a
 | [E06 W03 inventory](e06/w03.files.json) | Exact branch-qualified files |
 | [E07 W01](e07/w01.md) | Entry point routes to a compiled mode |
 | [E07 W01 inventory](e07/w01.files.json) | Exact branch-qualified files |
-| [E07 W02](e07/w02.md) | Content grain reviewed and its rubric stated |
+| [E07 W02](e07/w02.md) | Content grain reviewed, delivered by the report it records |
 | [E07 W02 inventory](e07/w02.files.json) | Exact branch-qualified files |
 | [E07 W03](e07/w03.md) | Every mode compiled within budget |
 | [E07 W03 inventory](e07/w03.files.json) | Exact branch-qualified files |
@@ -85,6 +85,8 @@ It matters because the skill's history, pull requests and planning have shared a
 | [E07 W06 inventory](e07/w06.files.json) | Exact branch-qualified files |
 | [E07 W07](e07/w07.md) | Each mode compiles against stubbed artifacts and protocols |
 | [E07 W07 inventory](e07/w07.files.json) | Exact branch-qualified files |
+| [E07 W08](e07/w08.md) | Grain rubric stated and held by Revise Mode |
+| [E07 W08 inventory](e07/w08.files.json) | Exact branch-qualified files |
 
 ## Links
 
