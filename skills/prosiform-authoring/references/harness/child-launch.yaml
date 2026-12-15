@@ -1,0 +1,8 @@
+claude:
+  subst:
+    pairs:
+      - ../contracts-and-dispatch.md#child-launch: harness/child-launch.md#claude-code
+codex:
+  subst:
+    pairs:
+      - ../contracts-and-dispatch.md#child-launch: harness/child-launch.md#codex

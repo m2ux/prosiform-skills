@@ -1,0 +1,8 @@
+claude:
+  levels:
+    retrieval: haiku
+    judgement: opus
+codex:
+  levels:
+    retrieval: gpt-6.1-sol
+    judgement: gpt-6.1-sol

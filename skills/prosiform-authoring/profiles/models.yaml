@@ -1,0 +1,12 @@
+claude:
+  levels:
+    retrieval: haiku
+    judgement: opus
+  use:
+    - ../references/harness/child-launch.yaml: [claude]
+codex:
+  levels:
+    retrieval: gpt-6.1-sol
+    judgement: gpt-6.1-sol
+  use:
+    - ../references/harness/child-launch.yaml: [codex]
