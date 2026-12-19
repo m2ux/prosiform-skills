@@ -9,6 +9,7 @@ Use the [repository layout](layout.md#trial-packaging) to stage the real entry a
 | Check | Required result | Rejection control |
 | --- | --- | --- |
 | [Preflight](https://github.com/m2ux/prosiform-skills/blob/acbfc0dc11f21f310bb74e72526e8399229b7499/skills/prosiform-authoring/scripts/trial_preflight.py#L125-L137) and [selection](https://github.com/m2ux/prosiform-skills/blob/acbfc0dc11f21f310bb74e72526e8399229b7499/skills/prosiform-authoring/scripts/trial_run.py#L58-L81) | Harness first in declaration and case order. The compiler ledger matches the complete released preset list. | A purpose-first ledger for a harness-first case fails. |
+| [Selection granularity](record-formats.md#protect-selection) | Resolve the exact harness and purpose presets. Inspect the selected operations and the text each caller receives. A private sibling edit leaves unrelated Markdown identical. | Broaden the link to include a sibling writer. Detect the extra instructions. A direct resource link or missing binding must fail the build audit. |
 | Dispatch | Compose the dispatching phase inline. The actual parent ledger records the direct child, its model and its bundle. | A linked phase that hides the edge from the released parent fails. |
 | [Isolation](https://github.com/m2ux/prosiform-skills/blob/acbfc0dc11f21f310bb74e72526e8399229b7499/skills/prosiform-authoring/scripts/trial_run.py#L99-L105) | Keep the selected operation and replace only its independent read. Check the exact expected substitutions and diagnostics. | Shadowing an active purpose key produces `W_SUBST_UNUSED` and fails. |
 | [Target reader](composition.md) | Compile both purposes, inspect source ranges, generated headings and every bundle. The parent sees the brief and shared fields. The child receives one reader. | Leave the required key unbound, add an unrelated writer as a sibling and check a deliberately broadened link. Detect any leaked operation. |
@@ -46,7 +47,7 @@ Use the [record decisions and pinned examples](record-formats.md). Exercise each
 | Complete manifest names an absent report | The caller stops before using the result. Valid partial and error records remain distinguishable. |
 | Register repeats or skips an ID, or drops a prior entry | Reject the update and preserve the original bytes. Absence before the first item remains valid. |
 | Feedback header contradicts a confirmed blocker | Recompute from the dispositions and stop before review approval. |
-| Reader asks for the rating cap | Inspect the emitted section and source ranges. Exclude schema bytes, write operations and resource warnings. |
+| Reader asks for the rating cap | Compile a reader for the meaning alone. Exclude schema bytes and writer instructions. Then vary the confirmed blockers with fixed bundles. Verify the returned cap and supporting identifiers against the complete register. |
 | Relocated installation lacks the validator or a schema | The affected handoff stops with a diagnostic. The complete installation validates offline. |
 
 ## Evidence and release

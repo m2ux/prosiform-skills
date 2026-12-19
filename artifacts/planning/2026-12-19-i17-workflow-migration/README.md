@@ -6,7 +6,7 @@
 
 One Work Package library supplies two thin skills. Development takes a change through implementation and delivery. Review evaluates an existing PR against its base and leaves the change to its author.
 
-See the [canonical repository layout](layout.md) for the source and installation trees. The [composition guide](composition.md) shows how the library selects an operation. [Record formats](record-formats.md) identifies the four JSON handoffs. Start with the [decomposition](decomposition.md). The [source map](sources.md) grounds the flow in the original definitions. The [executable foundation](e01.md) proves selection and dispatch before library expansion. The [evaluation plan](evals.md) covers each handoff before either installed route runs end to end.
+See the [canonical repository layout](layout.md) for the source and installation trees. The [composition guide](composition.md) shows how the library selects an operation. The [format guide](record-formats.md) shows when to use Markdown, YAML and validated JSON. Start with the [decomposition](decomposition.md). The [source map](sources.md) grounds the flow in the original definitions. The [executable foundation](e01.md) proves selection and dispatch before library expansion. The [evaluation plan](evals.md) covers each handoff before either installed route runs end to end.
 
 ## Artifacts
 
@@ -66,7 +66,7 @@ See the [canonical repository layout](layout.md) for the source and installation
 | [evals.md](evals.md) | Isolated cases, release controls and evidence |
 | [initiative.md](initiative.md) | [I17] Workflow Migration: Development and Review From One Work Package Library |
 | [layout.md](layout.md) | Canonical repository tree, installation and trial packaging |
-| [record-formats.md](record-formats.md) | Markdown and JSON Schema decisions, validation and experiments |
+| [record-formats.md](record-formats.md) | Format choices, selection granularity and validation experiments |
 | [review.md](review.md) | Goal trace, ranked findings and planning decisions |
 | [scope.md](scope.md) | Requirement baseline and boundaries |
 | [sources.md](sources.md) | Pinned definitions, direct bindings and exit map |

@@ -1,10 +1,30 @@
-# Markdown and JSON Schema
+# Choose a format by what the caller needs
 
-**Give a machine record one authoritative shape. Give the reader only the instructions needed to use it.** A JSON file can be the entire output of a stage. It needs no Markdown copy. A schema describes valid data. A Prosiform section explains what the data means, how to obtain it or what to do with it.
+**Start with the smallest piece a caller needs to select or replace.** Keep that piece independently addressable. Choose how to store data separately from how to compose instructions.
+
+## Format decisions
+
+| Consumer needs | Format and owner | Smallest unit available to pf | Trade-off |
+| --- | --- | --- | --- |
+| A rule, field meaning, operation, template or graph | Markdown in the owning subject or procedure | One named section and its reachable dependencies | A broad heading also selects its descendants. Use sibling headings for independently used parts. |
+| One structured example that travels together | A fenced block under a named Markdown heading | The enclosing section | A fence preserves formatting. Its internal keys cannot be selected. |
+| A set of compiler settings | Prosiform YAML frontmatter and named `.yaml` presets in `profiles/` | One named preset through `use` | Settings compose by preset. A selector cannot extract an arbitrary nested key. |
+| A complete record read or written by a tool | JSON at the run or trial location | No fields through ordinary links | A runtime operation can read the record and return a narrow result. |
+| Repeatable structural validation of a stored record | Adjacent JSON Schema consumed by the validator | No properties through ordinary links | A schema adds a validator, packaging and maintenance. It pays for itself only where a failed check prevents a bad handoff. |
+| Configuration mandated by a particular tool | The tool's native format, including TOML | No TOML keys through ordinary links | No Work Package consumer currently requires new TOML. Keep existing tool configuration with its tool. |
+
+## Protect selection
+
+- **For independent choices**, place the smallest meaningful instructions under sibling headings. Split at an actual difference in readers, replacement or authority. Keep fields together when every reader needs them together. There is no need for a file per key.
+- **For static settings**, keep values that steps read separately under headings in `settings.md`. Keep compiler choices in [named YAML presets](https://github.com/m2ux/prosiform/blob/f3df36b63e9fa07f889291181790d5b1b5e2c481/docs/writing/presets.md#shared-settings). Select the harness independently of purpose. Use exact names for the two fixed routes. Introduce a shared nested preset only for a setting reused as a unit.
+- **For compound data**, validate the complete record where it is written and consumed. Have the responsible operation return only what its caller needs. Keep separate instructions for interpreting that result. A Markdown heading selects instructions at build time. A running operation supplies actual values.
+- **For a new structured file**, name its producer, whole-record consumer, validation benefit and the selection that would be lost. When the only consumer is an agent reading one rule, keep the rule in Markdown. Avoid maintaining a second representation to recover lost selection.
+
+An ordinary link to YAML, TOML, JSON or JSON Schema is a [resource reference](https://github.com/m2ux/prosiform/blob/f3df36b63e9fa07f889291181790d5b1b5e2c481/docs/writing/references.md#what-is-carried-as-text). Resolve required data through a bound path and its owner. Use the compiler's import mechanism for preset YAML. [Frontmatter](https://github.com/m2ux/prosiform/blob/f3df36b63e9fa07f889291181790d5b1b5e2c481/docs/writing/frontmatter.md) configures a document and supplies no instruction text.
 
 ## Which records get a schema
 
-Use JSON Schema when another step consumes a complete stored record and rejecting a malformed record protects a decision. These four handoffs already use JSON in the source workflow.
+Use JSON Schema when another step consumes a complete stored record and rejecting a malformed record protects a decision. These four handoffs already use JSON in the source workflow. A manifest controls acceptance of a child result. The two registers survive updates and control closeout. Prior feedback constrains the verdict. Each has an independent consumer and a concrete failure case.
 
 | Record and source | Schema checks | Separate evidence or decision | Owner |
 | --- | --- | --- | --- |
@@ -36,7 +56,9 @@ artifacts/planning/
             Derive Rating Cap
 ```
 
-The summary reads `prior-feedback.md#rating-cap`. The triage flow selects the operations that establish the cap. The validator reads the schema beside the artifact. A field section explains the meaning and provenance of a value. It does not repeat the schema's type, required list or enum. A writer can inspect the local schema through the record tool. A consumer needing one meaning never receives the full schema or the writer.
+1. **Compile.** The rating consumer links `prior-feedback.md#rating-cap` for meaning and provenance. Place the writer and other field guidance outside that section. The compiler selects only the linked guidance.
+2. **Run.** Triage validates the complete register, reconciles source threads and derives the cap. It returns the cap and the identifiers needed to justify it. The rating step receives those values through its handoff. A step that actually audits the threads can request the underlying evidence separately.
+3. **Change.** Editing the writer alone must leave the rating consumer's Markdown identical. Changing a confirmed blocker must affect the derived result even when the compiled instructions are identical.
 
 Keep reusable shape fragments inside a schema with `$defs` and local `$ref` where useful. These references serve a validator. For [Prosiform field selection](https://github.com/m2ux/prosiform/blob/f3df36b63e9fa07f889291181790d5b1b5e2c481/docs/writing/references.md#what-is-carried-as-text) use a heading. Preserve a single schema source. Avoid a generated Markdown field catalogue or a second schema in a code fence.
 
@@ -55,6 +77,10 @@ Disposable examples used pf 0.47.0 and Ajv 8.17.1. These were planning experimen
 
 | Probe | Observation |
 | --- | --- |
+| Link directly to YAML, TOML, JSON and JSON Schema | All four links stayed as text with `W_RESOURCE_PORTABILITY`. No field content was selected. |
+| Import the same policy through a named preset | Direct and nested `.yaml` imports selected the intended substitution. `review.subst` did not select a subfield. TOML, JSON and schema file imports failed. |
+| Edit an unselected declaration in a shared YAML file | The selected preset explanation and emitted Markdown stayed identical. The ledger tracked the changed file digest. |
+| Select one heading in each of four Markdown files with fenced examples | YAML, TOML, JSON and schema examples each excluded a sibling writer. Selecting the whole file included it. Both keys of a single YAML block stayed together. |
 | Link to a JSON Pointer, then remove the JSON file | Both builds retained the link as text and emitted `W_RESOURCE_PORTABILITY`. The [trial runner](https://github.com/m2ux/prosiform-skills/blob/acbfc0dc11f21f310bb74e72526e8399229b7499/skills/prosiform-authoring/scripts/trial_run.py#L99-L105) rejects the warning. |
 | Select a Markdown field and a separate fenced schema in two builds | The field reader received only the meaning. The writer received the whole schema. A fenced block is selectable as a unit and still needs parsing to validate data. |
 | Validate the four pinned templates against candidate schemas | All four passed. Invalid statuses, missing fields, wrong types, incomplete issue references and an unexpected property were rejected. |

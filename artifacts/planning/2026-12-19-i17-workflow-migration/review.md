@@ -39,6 +39,8 @@ A disposable pf 0.47.0 specimen used the [target reader design](composition.md) 
 
 ## Record format review
 
+E00 records the smallest input each consumer needs and the cost of changing formats. E01 verifies preset selections and inspects the resulting Markdown separately from file digests. The [format experiments](record-formats.md#compiler-and-validator-experiments) support named YAML imports for configuration and heading links for instructions. No new TOML files or schema dependencies are needed beyond the existing plan.
+
 [Four source records](record-formats.md) are read as whole JSON documents. Their schemas own structural validation. Markdown retains selectable meanings and operations. E00 AC5 checks ownership, E02 AC7 and AC13 cover record validation and the shared handoffs, E04 AC2 covers thread reconciliation, and E05 AC2 checks installation. The format checks remain independent of the authority and evidence audits.
 
 ## Publication review

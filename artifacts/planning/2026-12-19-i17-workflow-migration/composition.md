@@ -2,7 +2,7 @@
 
 **Keep flows. Make a named section the smallest callable unit, a file the owner of one subject or procedure, and a folder a way to find related owners.** The compiled bundle is what a reader receives. Its contents depend on reachable links and selected presets.
 
-A stored artifact may be pure JSON. Use the [record format decisions](record-formats.md) to separate its machine-readable shape from the instructions a caller needs.
+Keep three decisions separate. A heading selects instructions, a named preset selects compiler settings, and an operation reads a stored value. The [format guide](record-formats.md) shows the cost of grouping several independently used fields in one structured block.
 
 ## Where to put a change
 

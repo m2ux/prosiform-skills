@@ -49,7 +49,7 @@ A disposable pf 0.47.0 specimen used a choice group mapping one shared child lin
 
 ## Profile bindings
 
-The entry imports each purpose from its own YAML file through `use`. Keep harness selection orthogonal. A shared caller links to the neutral key. A profile declares its key relative to the YAML file and its destination relative to the key. Use the same fragment at each endpoint when the caller requests a section.
+The entry imports each purpose from its own YAML file through `use`. Select the harness separately. Keep the [smallest selectable unit](record-formats.md#protect-selection) explicit for each caller. Use `pf --explain-preset` to check the effective bindings and inspect the emitted documents to check what each reader receives. A shared caller links to the neutral key. A profile declares its key relative to the YAML file and its destination relative to the key. Use the same fragment at each endpoint when the caller requests a section.
 
 | Neutral reference from the library root | Development destination | Review destination | Observable result |
 | --- | --- | --- | --- |
