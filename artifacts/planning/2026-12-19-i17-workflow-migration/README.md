@@ -4,6 +4,8 @@
 
 ## Executive Summary
 
+**Blocked by [Prosiform P10 — Structured Keys](https://github.com/m2ux/prosiform/issues/1024).** Confirm the [compiler prerequisite](review.md#compiler-prerequisite) before starting decomposition.
+
 One Work Package library supplies two thin skills. Development takes a change through implementation and delivery. Review evaluates an existing PR against its base and leaves the change to its author.
 
 See the [canonical repository layout](layout.md) for the source and installation trees. The [composition guide](composition.md) shows how the library selects an operation. The [format guide](record-formats.md) shows when to use Markdown, YAML and validated JSON. Start with the [decomposition](decomposition.md). The [source map](sources.md) grounds the flow in the original definitions. The [executable foundation](e01.md) proves selection and dispatch before library expansion. The [evaluation plan](evals.md) covers each handoff before either installed route runs end to end.
@@ -75,6 +77,7 @@ See the [canonical repository layout](layout.md) for the source and installation
 
 | Resource | Link |
 | --- | --- |
+| Compiler prerequisite | [Prosiform P10 — Structured Keys](https://github.com/m2ux/prosiform/issues/1024) |
 | Skills Development | [Board 21](https://github.com/users/m2ux/projects/21) |
 | Source | [Work Package](https://github.com/m2ux/workflow-server/blob/fcce61e41dab4c9be7a29308351fe0d85eb6ba00/corpus/work-package/workflow.yaml) |
 | [I17] Workflow Migration: Development and Review From One Work Package Library | [#12](https://github.com/m2ux/prosiform-skills/issues/12) |

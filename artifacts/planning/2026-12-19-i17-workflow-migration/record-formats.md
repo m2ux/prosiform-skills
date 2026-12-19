@@ -8,9 +8,10 @@
 | --- | --- | --- | --- |
 | A rule, field meaning, operation, template or graph | Markdown in the owning subject or procedure | One named section and its reachable dependencies | A broad heading also selects its descendants. Use sibling headings for independently used parts. |
 | One structured example that travels together | A fenced block under a named Markdown heading | The enclosing section | A fence preserves formatting. Its internal keys cannot be selected. |
+| A static value or subtree from a declared source | YAML, JSON or JSON Schema as data | One key or subtree using the [verified P10 build](review.md#compiler-prerequisite) | Select only the required data. A selected schema fragment supplies no validation on its own. |
 | A set of compiler settings | Prosiform YAML frontmatter and named `.yaml` presets in `profiles/` | One named preset through `use` | Settings compose by preset. A selector cannot extract an arbitrary nested key. |
 | A complete record read or written by a tool | JSON at the run or trial location | No fields through ordinary links | A runtime operation can read the record and return a narrow result. |
-| Repeatable structural validation of a stored record | Adjacent JSON Schema consumed by the validator | No properties through ordinary links | A schema adds a validator, packaging and maintenance. It pays for itself only where a failed check prevents a bad handoff. |
+| Repeatable structural validation of a stored record | Adjacent JSON Schema consumed by the validator | The validator consumes the whole schema | A schema adds a validator, packaging and maintenance. It pays for itself only where a failed check prevents a bad handoff. |
 | Configuration mandated by a particular tool | The tool's native format, including TOML | No TOML keys through ordinary links | No Work Package consumer currently requires new TOML. Keep existing tool configuration with its tool. |
 
 ## Protect selection
@@ -20,7 +21,7 @@
 - **For compound data**, validate the complete record where it is written and consumed. Have the responsible operation return only what its caller needs. Keep separate instructions for interpreting that result. A Markdown heading selects instructions at build time. A running operation supplies actual values.
 - **For a new structured file**, name its producer, whole-record consumer, validation benefit and the selection that would be lost. When the only consumer is an agent reading one rule, keep the rule in Markdown. Avoid maintaining a second representation to recover lost selection.
 
-An ordinary link to YAML, TOML, JSON or JSON Schema is a [resource reference](https://github.com/m2ux/prosiform/blob/f3df36b63e9fa07f889291181790d5b1b5e2c481/docs/writing/references.md#what-is-carried-as-text). Resolve required data through a bound path and its owner. Use the compiler's import mechanism for preset YAML. [Frontmatter](https://github.com/m2ux/prosiform/blob/f3df36b63e9fa07f889291181790d5b1b5e2c481/docs/writing/frontmatter.md) configures a document and supplies no instruction text.
+Outside declared data selections and preset imports, an ordinary link to YAML, TOML, JSON or JSON Schema is a [resource reference](https://github.com/m2ux/prosiform/blob/f3df36b63e9fa07f889291181790d5b1b5e2c481/docs/writing/references.md#what-is-carried-as-text). Use the delivered P10 contract for static selections. Resolve runtime data through a bound path and its owner. Use the compiler's import mechanism for preset YAML. [Frontmatter](https://github.com/m2ux/prosiform/blob/f3df36b63e9fa07f889291181790d5b1b5e2c481/docs/writing/frontmatter.md) configures a document and supplies no instruction text.
 
 ## Which records get a schema
 

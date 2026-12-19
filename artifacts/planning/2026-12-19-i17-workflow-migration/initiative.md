@@ -2,6 +2,8 @@
 
 An operator chooses development or independent PR review through a dedicated skill. Each builds the instructions it needs from one portable Work Package library. The selected route preserves the original decisions and can be evaluated one handoff at a time.
 
+**Blocked by [Prosiform P10 — Structured Keys](https://github.com/m2ux/prosiform/issues/1024).** All six epics wait for a verified Prosiform build that delivers native YAML and JSON key selection, including JSON Schema as data. Proposal approval alone leaves the migration blocked.
+
 Branch: `i17/main`
 
 ## Problem

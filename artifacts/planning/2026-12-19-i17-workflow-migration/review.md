@@ -7,6 +7,12 @@
 - The decomposition review precedes executable work. Operator authority stays with the parent. Shared procedures and variant contracts follow the Prosiform authoring guidance.
 - The [canonical repository layout](layout.md) keeps shared instructions outside the two thin skills. Keep local covers the entire review run, including report retention, retries and closeout.
 
+## Compiler prerequisite
+
+[Prosiform P10 — Structured Keys](https://github.com/m2ux/prosiform/issues/1024) blocks the entire initiative, starting with E00 W01. Keep E00 in Backlog until the feature is delivered. Proposal approval, conversion to an initiative or administrative closure alone cannot establish delivery.
+
+**Recommendation**  Resolve E00’s open question with the compiler version or commit and a link to passing native checks for P10. Confirm selection from YAML and JSON, including a JSON Schema enum, and failure on a missing required key. Use the [pinned Work Package examples](https://github.com/m2ux/prosiform/blob/engineering/artifacts/planning/2026-12-19-structured-key-selection/feasibility.md#where-this-helps) if additional evidence is needed. Record the build and evidence here before removing the question. If P10 closes before delivery, carry the block forward to its implementation issue.
+
 ## Goal trace
 
 | Goal clause | Initiative | Epics | Epic criteria | Requirement |
@@ -47,7 +53,7 @@ E00 records the smallest input each consumer needs and the cost of changing form
 
 | Epic | Priority | Starts after |
 | --- | ---: | --- |
-| [Workflow Decomposition](https://github.com/m2ux/prosiform-skills/issues/13) | 5 | Source baseline |
+| [Workflow Decomposition](https://github.com/m2ux/prosiform-skills/issues/13) | 5 | [Verified P10 build](#compiler-prerequisite) and source baseline |
 | [Executable Foundation](https://github.com/m2ux/prosiform-skills/issues/18) | 4 | Approved decomposition |
 | [Shared Library](https://github.com/m2ux/prosiform-skills/issues/14) | 3 | Native foundation evidence |
 | [Development Path](https://github.com/m2ux/prosiform-skills/issues/15) | 2 | Shared coordinator |
