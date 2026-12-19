@@ -46,3 +46,18 @@ Use [run scope](https://github.com/m2ux/prosiform/blob/f3df36b63e9fa07f889291181
 ## Compiler inspection
 
 A disposable pf 0.47.0 specimen used a choice group mapping one shared child link to development or review. Both child bundles retained a common section and only the selected operation. No selection prompted for a choice and a dual selection failed. A trial stub at the same key took precedence and reported the shadowed production pair. This checks the mechanism only. It establishes neither a compiled migration nor native execution.
+
+## Profile bindings
+
+The entry imports each purpose from its own YAML file through `use`. Keep harness selection orthogonal. A shared caller links to the neutral key. A profile declares its key relative to the YAML file and its destination relative to the key. Use the same fragment at each endpoint when the caller requests a section.
+
+| Neutral reference from the library root | Development destination | Review destination | Observable result |
+| --- | --- | --- | --- |
+| `phases/start.md#graph` | `start-development.md` | `start-review.md` | Bound target or recorded stop |
+| `flows/select-analysis.md` | `choose-analysis.md` | `choose-review-analysis.md` | Inline or full structural analysis |
+| `phases/disposition.md#graph` | `remediate-change.md` | `assess-review.md` | Verified evidence for submission or an explicit stop |
+| `phases/submit.md#graph` | `submit-development.md` | `submit-review.md` | Retained terminal evidence or permitted revision |
+
+The procedure that owns a loop also owns its return target. For example, the development disposition can re-enter implementation. The review procedure returns a finding. A shared parent must never link directly to an unconditional development retry. Check both caller and child reachability.
+
+A second isolated compiler check used [YAML imports](https://github.com/m2ux/prosiform/blob/f3df36b63e9fa07f889291181790d5b1b5e2c481/docs/writing/presets.md#shared-settings) with separate purpose and harness groups. For each combination of development or review with Codex or Claude, the same-agent phase and its dispatched child contained only their respective purpose markers. The specimen tested selection, including a retained graph fragment. It exercised no harness or model.
