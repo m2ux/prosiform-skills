@@ -7,6 +7,8 @@
   "main:library/work-package/artifacts/assessment/structural-pass.md",
   "main:library/work-package/artifacts/assessment/prism-manifest.md",
   "main:library/work-package/artifacts/assessment/structural-evidence.md",
+  "main:library/work-package/artifacts/assessment/prism-manifest.schema.json",
+  "main:tests/work-package/test_prism_manifest.py",
   "main:trials/work-package/shims/structural-analysis.md",
   "main:trials/work-package/cases/structural-analysis.json",
   "main:trials/work-package/flows/structural-analysis.md"

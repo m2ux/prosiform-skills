@@ -19,6 +19,10 @@ prosiform-skills/
 │       │   ├── harness.yaml
 │       │   ├── develop.yaml
 │       │   └── review.yaml
+│       ├── scripts/
+│       │   ├── validate-record.cjs
+│       │   ├── package.json
+│       │   └── package-lock.json
 │       ├── references/
 │       │   └── execution.md
 │       ├── artifacts/
@@ -61,7 +65,7 @@ Keep `phases/` and `flows/` flat. Use action and subject names such as `verify-t
 | `assessment/` | Change, diff, reports, structural evidence, validation and recommendations |
 | `delivery/` | Review summary, approval, receipts, PR, registers and final outcome |
 
-Keep common fields and operations beside their concrete variants. The [target example](composition.md#verify-a-target) shows one consumer and two interchangeable readers. Keep trial-only implementations under `trials/work-package/`.
+For the [four validated JSON records](record-formats.md), put each `.schema.json` beside its subject. Keep the deterministic validator in `scripts/`. Keep common fields and operations beside their concrete variants. The [target example](composition.md#verify-a-target) shows one consumer and two interchangeable readers. Keep trial-only implementations under `trials/work-package/`.
 
 ## Installation and resolution
 
@@ -78,4 +82,4 @@ For a [frozen trial package](https://github.com/m2ux/prosiform-skills/blob/acbfc
 1. E00 reconciles every inventory with these roots and records each definition's owner.
 2. E01 builds the relocated library, tests import direction and exercises the runner against staged sources. The repository README records the layout.
 3. E02–E04 extend the library and its sibling checks. Neither purpose can import its sibling skill.
-4. E05 publishes the two thin entries and installation instructions. The installation tests check the three layouts above and a missing-library refusal.
+4. E05 publishes the two thin entries and installation instructions. The installation tests check the three layouts above, the validator and its local schemas, and refusals for missing dependencies.

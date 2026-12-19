@@ -11,6 +11,11 @@
   "main:trials/work-package/profiles/recorded.yaml",
   "main:trials/work-package/artifacts/tool-record.md",
   "main:tests/work-package/test_receipts.py",
+  "main:library/work-package/scripts/validate-record.cjs",
+  "main:library/work-package/scripts/package.json",
+  "main:library/work-package/scripts/package-lock.json",
+  "main:tests/work-package/test_record_validation.py",
+  "main:tests/work-package/fixtures/record.schema.json",
   "main:trials/work-package/shims/run-bindings.md",
   "main:trials/work-package/cases/run-bindings.json",
   "main:trials/work-package/flows/run-bindings.md"

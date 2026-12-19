@@ -12,9 +12,9 @@
 | Goal clause | Initiative | Epics | Epic criteria | Requirement |
 | --- | --- | --- | --- | --- |
 | Install two thin skills over one external library | AC1 | E00–E05 | E00 AC1–AC7, E01 AC1–AC5, E02 AC1–AC3 and AC11, E03 AC1, E04 AC1, E05 AC1–AC3 | Layout, selection and relocation |
-| Preserve decisions and observable outcomes | AC2 | E00–E05 | E00 AC1–AC7, E01 AC3 and AC7–AC8, E02 AC4–AC12, E03 AC1–AC9, E04 AC1–AC12, E05 AC4 | Source-based routing, delivery and disposition |
+| Preserve decisions and observable outcomes | AC2 | E00–E05 | E00 AC1–AC7, E01 AC3 and AC7–AC8, E02 AC4–AC13, E03 AC1–AC9, E04 AC1–AC12, E05 AC4 | Source-based routing, delivery and disposition |
 | Protect the reviewed revision and local outputs | AC3 | E00, E01, E02, E04, E05 | E00 AC3–AC7, E01 AC6 and AC9, E02 AC2–AC3 and AC6, E04 AC1–AC12, E05 AC2 and AC4 | Author control, zero remote writes for Keep local and explicit publication |
-| Evaluate the parts before integration | AC4 | E00–E05 | E00 AC8, E01 AC1–AC9, E02 AC1–AC12, E03 AC1–AC9, E04 AC1–AC12, E05 AC4–AC6 | Isolated trials and native evidence |
+| Evaluate the parts before integration | AC4 | E00–E05 | E00 AC8, E01 AC1–AC9, E02 AC1–AC13, E03 AC1–AC9, E04 AC1–AC12, E05 AC4–AC6 | Isolated trials and native evidence |
 
 ## Ranked risks
 
@@ -36,6 +36,10 @@ A disposable pf 0.47.0 specimen used the [target reader design](composition.md) 
 - The build requested a choice when purpose was omitted. Selecting both returned `E_ALTERNATIVE_UNRESOLVED`. Removing the selected mapping returned `E_TARGET_NOT_FOUND`.
 - Editing only the development reader changed its child bundle and ledger files. The development parent and the review build were byte-identical.
 - These checks cover composition. The [evaluation plan](evals.md) requires behavioral and native evidence from the actual migration.
+
+## Record format review
+
+[Four source records](record-formats.md) are read as whole JSON documents. Their schemas own structural validation. Markdown retains selectable meanings and operations. E00 AC5 checks ownership, E02 AC7 and AC13 cover record validation and the shared handoffs, E04 AC2 covers thread reconciliation, and E05 AC2 checks installation. The format checks remain independent of the authority and evidence audits.
 
 ## Publication review
 

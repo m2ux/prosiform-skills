@@ -11,7 +11,8 @@ The [repository layout](layout.md) separates production instructions from skill 
 | `workflow.md` | Operator Contract, purpose and harness choices, start and finish. Each top-level skill outside the library fixes one purpose. |
 | `settings.md`, `profiles/` | Static values and cohesive alternatives. The harness supplies capability mappings. Purpose selects implementations with run-scoped substitutions. |
 | `references/execution.md` | Common runtime conventions for reading graphs, contracts and child handoffs. |
-| `artifacts/<subject>/` | One subject per definition. Named templates, fields, results, rules and operations for reading, creating, checking and updating that subject. A message and the interface that delivers it have separate owners. |
+| `scripts/validate-record.cjs` | Apply the owning JSON Schema at the handoff and identify malformed data. |
+| `artifacts/<subject>/` | One subject per definition. [Schemas](record-formats.md) own the structure of validated records. Named templates, fields, results, rules and operations for reading, creating, checking and updating that subject. A message and the interface that delivers it have separate owners. |
 | `phases/` | Same-agent segments of the coordinator. Compose dispatching phases inline so ⇉ belongs to the actual parent bundle. Use → for same-agent segments that do not dispatch. The parent keeps authority, interaction and continuation. |
 | `flows/` | A focused reusable procedure. Compose a local procedure inline. Use ⇉ for isolated work with a brief, Given, Leaves, Answers and drawn failure routes. |
 
@@ -64,4 +65,4 @@ This is the design overview. The detailed phase graphs specialize the outgoing e
 
 ## Review gate
 
-Trace each step through its routines and inherited technique instructions to the artifact operation it invokes. Record the condition, actual input, answer, writer, consumer, authority and test. Check alternate route closures in both directions. A slot is interchangeable only when the caller can consume every legal answer. Where the successor set changes, select the enclosing procedure. Map each operation, phase, child and handoff to positive and adverse cases with an independent oracle. Reject any unreachable outcome, duplicate writer or missing negative case.
+Trace each step through its routines and inherited technique instructions to the artifact operation it invokes. Record the condition, actual input, answer, writer, consumer, authority and test. Identify the stored format, structural validator if any, selectable field meanings and the evidence that must be checked independently. Check alternate route closures in both directions. A slot is interchangeable only when the caller can consume every legal answer. Where the successor set changes, select the enclosing procedure. Map each operation, phase, child and handoff to positive and adverse cases with an independent oracle. Reject any unreachable outcome, duplicate writer or missing negative case.

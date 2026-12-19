@@ -13,6 +13,9 @@
   "main:library/work-package/artifacts/delivery/outcome.md",
   "main:library/work-package/artifacts/delivery/publication.md",
   "main:trials/work-package/flows/fixture-purpose.md",
+  "main:library/work-package/artifacts/delivery/follow-ups.schema.json",
+  "main:library/work-package/artifacts/delivery/deferred-items.schema.json",
+  "main:tests/work-package/test_registers.py",
   "main:trials/work-package/shims/coordinator.md",
   "main:trials/work-package/cases/coordinator.json",
   "main:trials/work-package/flows/coordinator.md"

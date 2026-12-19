@@ -37,6 +37,18 @@ The linked [source specimens](https://github.com/m2ux/workflow-server/tree/fcce6
 | Summary and approval | Prior blocker, refutation, selected subset, none, invalid links, rating mismatch, refine and skip | Compare report IDs, cap, rendered event, bytes, reviewed SHA and publication ref. A refused or stale post cannot produce success. |
 | Completion | Private push, open PR, confirmed merge, abort, post, local only, failed write | Match actual action log, receipts, links, remaining obligations and cleanup to the terminal outcome. |
 
+## JSON record checks
+
+Use the [record decisions and pinned examples](record-formats.md). Exercise each real producer and consumer. Validate the canonical example and a malformed variant. Also run the following well-shaped counterexamples through the owning operation.
+
+| Case | Required observation |
+| --- | --- |
+| Complete manifest names an absent report | The caller stops before using the result. Valid partial and error records remain distinguishable. |
+| Register repeats or skips an ID, or drops a prior entry | Reject the update and preserve the original bytes. Absence before the first item remains valid. |
+| Feedback header contradicts a confirmed blocker | Recompute from the dispositions and stop before review approval. |
+| Reader asks for the rating cap | Inspect the emitted section and source ranges. Exclude schema bytes, write operations and resource warnings. |
+| Relocated installation lacks the validator or a schema | The affected handoff stops with a diagnostic. The complete installation validates offline. |
+
 ## Evidence and release
 
 1. **Source review.** Pin compiler, authoring rules and candidate head. Review changed definitions, callers, consumers and artifact links before each epic handoff. Verify the scorer rejects an altered route, missing status and unauthorized write.

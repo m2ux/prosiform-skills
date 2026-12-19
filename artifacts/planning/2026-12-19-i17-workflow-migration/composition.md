@@ -2,11 +2,14 @@
 
 **Keep flows. Make a named section the smallest callable unit, a file the owner of one subject or procedure, and a folder a way to find related owners.** The compiled bundle is what a reader receives. Its contents depend on reachable links and selected presets.
 
+A stored artifact may be pure JSON. Use the [record format decisions](record-formats.md) to separate its machine-readable shape from the instructions a caller needs.
+
 ## Where to put a change
 
 | Change | Owner | Check |
 | --- | --- | --- |
-| Give a record a field or invariant | Its artifact | Consumers link the same field definition. |
+| Change the accepted shape of a validated record | Its JSON Schema | Producers and consumers validate the same stored data. |
+| Define a field’s meaning or evidence | Its artifact section | Consumers link the same definition. |
 | Read, verify or update that record | A named operation on the artifact | A reader can select the read without receiving a writer. |
 | Choose a retry, join branches or settle a failure | The narrowest graph that owns the decision | Every exit retains its required result. |
 | Substitute work with the same observable promise | A purpose profile and a concrete operation | The caller and its fixtures still work with either implementation. |
