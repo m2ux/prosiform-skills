@@ -67,3 +67,9 @@ Start with the [decomposition](decomposition.md). The [source map](sources.md) g
 | --- | --- |
 | Skills Development | [Board 21](https://github.com/users/m2ux/projects/21) |
 | Source | [Work Package](https://github.com/m2ux/workflow-server/blob/fcce61e41dab4c9be7a29308351fe0d85eb6ba00/corpus/work-package/workflow.yaml) |
+| [I17] Workflow Migration: Development and Review From One Work Package Library | [#12](https://github.com/m2ux/prosiform-skills/issues/12) |
+| [I17:E00] Workflow Decomposition: Work Package Responsibilities and Handoffs | [#13](https://github.com/m2ux/prosiform-skills/issues/13) |
+| [I17:E01] Shared Library: Reusable Instructions and Isolated Trials | [#14](https://github.com/m2ux/prosiform-skills/issues/14) |
+| [I17:E02] Development Path: From Ticket to Verified Delivery | [#15](https://github.com/m2ux/prosiform-skills/issues/15) |
+| [I17:E03] Review Path: Evidence and Verdict for an Existing Pull Request | [#16](https://github.com/m2ux/prosiform-skills/issues/16) |
+| [I17:E04] Skill Entry Points: Portable Development and Review Builds | [#17](https://github.com/m2ux/prosiform-skills/issues/17) |

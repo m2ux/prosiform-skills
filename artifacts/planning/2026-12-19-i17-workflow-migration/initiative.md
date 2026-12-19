@@ -26,11 +26,11 @@ The current workflow spreads the choice of work across the run.
 
 | Epic | Description | Coverage | Depends on | Done |
 | --- | --- | --- | --- | --- |
-| [E00](https://github.com/m2ux/prosiform-skills/blob/engineering/artifacts/planning/2026-12-19-i17-workflow-migration/e00.md) | Workflow Decomposition | AC1, AC2, AC3, AC4 |  |  |
-| [E01](https://github.com/m2ux/prosiform-skills/blob/engineering/artifacts/planning/2026-12-19-i17-workflow-migration/e01.md) | Shared Library | AC1, AC2, AC3, AC4 | [E00](https://github.com/m2ux/prosiform-skills/blob/engineering/artifacts/planning/2026-12-19-i17-workflow-migration/e00.md) |  |
-| [E02](https://github.com/m2ux/prosiform-skills/blob/engineering/artifacts/planning/2026-12-19-i17-workflow-migration/e02.md) | Development Path | AC1, AC2, AC4 | [E01](https://github.com/m2ux/prosiform-skills/blob/engineering/artifacts/planning/2026-12-19-i17-workflow-migration/e01.md) |  |
-| [E03](https://github.com/m2ux/prosiform-skills/blob/engineering/artifacts/planning/2026-12-19-i17-workflow-migration/e03.md) | Review Path | AC1, AC2, AC3, AC4 | [E01](https://github.com/m2ux/prosiform-skills/blob/engineering/artifacts/planning/2026-12-19-i17-workflow-migration/e01.md) |  |
-| [E04](https://github.com/m2ux/prosiform-skills/blob/engineering/artifacts/planning/2026-12-19-i17-workflow-migration/e04.md) | Skill Entry Points | AC1, AC2, AC3, AC4 | [E02](https://github.com/m2ux/prosiform-skills/blob/engineering/artifacts/planning/2026-12-19-i17-workflow-migration/e02.md), [E03](https://github.com/m2ux/prosiform-skills/blob/engineering/artifacts/planning/2026-12-19-i17-workflow-migration/e03.md) |  |
+| [E00](https://github.com/m2ux/prosiform-skills/issues/13) | Workflow Decomposition | AC1, AC2, AC3, AC4 |  |  |
+| [E01](https://github.com/m2ux/prosiform-skills/issues/14) | Shared Library | AC1, AC2, AC3, AC4 | [E00](https://github.com/m2ux/prosiform-skills/issues/13) |  |
+| [E02](https://github.com/m2ux/prosiform-skills/issues/15) | Development Path | AC1, AC2, AC4 | [E01](https://github.com/m2ux/prosiform-skills/issues/14) |  |
+| [E03](https://github.com/m2ux/prosiform-skills/issues/16) | Review Path | AC1, AC2, AC3, AC4 | [E01](https://github.com/m2ux/prosiform-skills/issues/14) |  |
+| [E04](https://github.com/m2ux/prosiform-skills/issues/17) | Skill Entry Points | AC1, AC2, AC3, AC4 | [E02](https://github.com/m2ux/prosiform-skills/issues/15), [E03](https://github.com/m2ux/prosiform-skills/issues/16) |  |
 
 ## Acceptance Criteria
 

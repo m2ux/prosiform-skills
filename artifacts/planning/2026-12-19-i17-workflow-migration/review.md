@@ -23,3 +23,17 @@
 4. **A simulated success can conceal a failed handoff.** Separate compilation, controlled fixtures, transport and released native evidence. Include rejected and interrupted paths.
 
 Scope and design evidence bind to the revisions in the source map. A changed source, profile or consumer requires a fresh affected-case review.
+
+## Publication review
+
+| Epic | Priority | Starts after |
+| --- | ---: | --- |
+| [Workflow Decomposition](https://github.com/m2ux/prosiform-skills/issues/13) | 4 | Source baseline |
+| [Shared Library](https://github.com/m2ux/prosiform-skills/issues/14) | 3 | Approved decomposition |
+| [Development Path](https://github.com/m2ux/prosiform-skills/issues/15) | 2 | Shared coordinator |
+| [Review Path](https://github.com/m2ux/prosiform-skills/issues/16) | 2 | Shared coordinator |
+| [Skill Entry Points](https://github.com/m2ux/prosiform-skills/issues/17) | 1 | Both purpose profiles |
+
+The issue bodies, task plans and inventories form the planning baseline. The [initiative](https://github.com/m2ux/prosiform-skills/issues/12) and its epic rows own delivery progress. The decomposition review confirms the proposed file boundaries before implementation.
+
+Work Planner read back all six issue bodies and labels. The format checks reported no corrections or decisions. The dependency check covered 18 task plans with adjacent inventories and found no ordering, joining, numbering or file conflicts. Both branches of work have equal priority. The combined review targets main through `i17/main`. No migration trial is claimed by these planning checks.
