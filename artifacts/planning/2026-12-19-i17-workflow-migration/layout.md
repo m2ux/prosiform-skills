@@ -19,7 +19,14 @@ prosiform-skills/
 │       │   ├── harness.yaml
 │       │   ├── develop.yaml
 │       │   └── review.yaml
+│       ├── references/
+│       │   └── execution.md
 │       ├── artifacts/
+│       │   ├── run/
+│       │   ├── planning/
+│       │   ├── implementation/
+│       │   ├── assessment/
+│       │   └── delivery/
 │       ├── phases/
 │       └── flows/
 ├── tests/
@@ -40,7 +47,21 @@ prosiform-skills/
 - **Skills**  Each new skill owns one trigger, dependency checks, a fixed purpose and the handoff to the compiled root. Keep each folder to one `SKILL.md`.
 - **Library**  Each workflow family owns a single `library/<family>/` tree. Work Package owns the [production definitions](decomposition.md#folder-responsibilities) for both routes, including their distinct operations. The library has no dependency on a skill folder, test fixture or workspace location.
 - **Checks**  Keep deterministic checks and expected results in `tests/<family>/`. Keep trial inputs, shims, doubles and evidence scoring in `trials/<family>/`. Each case names its boundary and oracle. A shared shim may serve multiple cases when they have the same caller and isolation boundary.
-- **Documentation**  The repository README explains installation and links to the library, each entry and their checks. The existing authoring skill stays in place. Finding Classifier supplies the pattern for responsibilities inside the library.
+- **Documentation**  The repository README explains installation and links to the library, each entry and their checks. The existing authoring skill stays in place. The [composition guide](composition.md) explains the design choices and the lessons from Finding Classifier.
+
+## Library navigation
+
+Keep `phases/` and `flows/` flat. Use action and subject names such as `verify-target.md`. Group artifacts one level deep by the subject they describe. Both purposes can use a subject. A folder name never selects an implementation.
+
+| Artifact directory | Examples |
+| --- | --- |
+| `run/` | Request, reference and identity, authority, tools, operator interface and messages |
+| `planning/` | Ticket, baseline, prior feedback, assumptions, plan and task contract |
+| `implementation/` | Implementation, contract suite, provenance, repairs and change fragment |
+| `assessment/` | Change, diff, reports, structural evidence, validation and recommendations |
+| `delivery/` | Review summary, approval, receipts, PR, registers and final outcome |
+
+Keep common fields and operations beside their concrete variants. The [target example](composition.md#verify-a-target) shows one consumer and two interchangeable readers. Keep trial-only implementations under `trials/work-package/`.
 
 ## Installation and resolution
 

@@ -3,9 +3,9 @@
   "main:library/work-package/flows/implement-tasks.md",
   "main:library/work-package/flows/write-contract-tests.md",
   "main:library/work-package/flows/join-implementation.md",
-  "main:library/work-package/artifacts/implementation.md",
-  "main:library/work-package/artifacts/contract-suite.md",
-  "main:library/work-package/artifacts/provenance.md",
+  "main:library/work-package/artifacts/implementation/implementation.md",
+  "main:library/work-package/artifacts/implementation/contract-suite.md",
+  "main:library/work-package/artifacts/implementation/provenance.md",
   "main:trials/work-package/shims/implementation-join.md",
   "main:trials/work-package/cases/implementation-join.json",
   "main:trials/work-package/flows/implementation-join.md"

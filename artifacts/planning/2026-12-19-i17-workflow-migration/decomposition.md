@@ -4,13 +4,14 @@ Settle the artifact model first. Match each input to its producer, then draw the
 
 ## Folder responsibilities
 
-The [repository layout](layout.md) separates production instructions from skill entry points, tests and trial material.
+The [repository layout](layout.md) separates production instructions from skill entry points, tests and trial material. Use the [composition guide](composition.md) to choose section boundaries, file owners and points of variation.
 
 | Under `library/work-package/` | Owns |
 | --- | --- |
 | `workflow.md` | Operator Contract, purpose and harness choices, start and finish. Each top-level skill outside the library fixes one purpose. |
 | `settings.md`, `profiles/` | Static values and cohesive alternatives. The harness supplies capability mappings. Purpose selects implementations with run-scoped substitutions. |
-| `artifacts/` | One subject per definition. Template, fields, rules and operations for reading, creating, checking and updating that subject. A message and the interface that delivers it have separate owners. |
+| `references/execution.md` | Common runtime conventions for reading graphs, contracts and child handoffs. |
+| `artifacts/<subject>/` | One subject per definition. Named templates, fields, results, rules and operations for reading, creating, checking and updating that subject. A message and the interface that delivers it have separate owners. |
 | `phases/` | Same-agent segments of the coordinator. Compose dispatching phases inline so ⇉ belongs to the actual parent bundle. Use → for same-agent segments that do not dispatch. The parent keeps authority, interaction and continuation. |
 | `flows/` | A focused reusable procedure. Compose a local procedure inline. Use ⇉ for isolated work with a brief, Given, Leaves, Answers and drawn failure routes. |
 

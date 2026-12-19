@@ -4,10 +4,9 @@
   "main:library/work-package/flows/prepare-ticket.md",
   "main:library/work-package/flows/elicit-requirements.md",
   "main:library/work-package/flows/confirm-plan.md",
-  "main:library/work-package/artifacts/ticket.md",
-  "main:library/work-package/artifacts/requirements.md",
-  "main:library/work-package/artifacts/task-contract.md",
-  "main:library/work-package/artifacts/development-target.md",
+  "main:library/work-package/artifacts/planning/ticket.md",
+  "main:library/work-package/artifacts/planning/requirements.md",
+  "main:library/work-package/artifacts/planning/task-contract.md",
   "main:trials/work-package/shims/development-intake.md",
   "main:trials/work-package/cases/development-intake.json",
   "main:trials/work-package/flows/development-intake.md"

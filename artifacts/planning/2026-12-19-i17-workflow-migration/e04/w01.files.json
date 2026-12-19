@@ -4,10 +4,9 @@
   "main:library/work-package/flows/bind-review.md",
   "main:library/work-package/flows/triage-feedback.md",
   "main:library/work-package/flows/prepare-baseline.md",
-  "main:library/work-package/artifacts/review-target.md",
-  "main:library/work-package/artifacts/prior-feedback.md",
-  "main:library/work-package/artifacts/baseline.md",
-  "main:library/work-package/artifacts/reference-plan.md",
+  "main:library/work-package/artifacts/planning/prior-feedback.md",
+  "main:library/work-package/artifacts/planning/baseline.md",
+  "main:library/work-package/artifacts/planning/reference-plan.md",
   "main:trials/work-package/shims/review-intake.md",
   "main:trials/work-package/cases/review-intake.json",
   "main:trials/work-package/flows/review-intake.md"

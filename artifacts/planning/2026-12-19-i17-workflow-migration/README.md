@@ -6,12 +6,13 @@
 
 One Work Package library supplies two thin skills. Development takes a change through implementation and delivery. Review evaluates an existing PR against its base and leaves the change to its author.
 
-See the [canonical repository layout](layout.md) for the source and installation trees. Start with the [decomposition](decomposition.md). The [source map](sources.md) grounds the flow in the original definitions. The [executable foundation](e01.md) proves selection and dispatch before library expansion. The [evaluation plan](evals.md) covers each handoff before either installed route runs end to end.
+See the [canonical repository layout](layout.md) for the source and installation trees. The [composition guide](composition.md) shows how the library selects an operation. Start with the [decomposition](decomposition.md). The [source map](sources.md) grounds the flow in the original definitions. The [executable foundation](e01.md) proves selection and dispatch before library expansion. The [evaluation plan](evals.md) covers each handoff before either installed route runs end to end.
 
 ## Artifacts
 
 | Artifact | What it holds |
 | --- | --- |
+| [composition.md](composition.md) | Section interfaces, ownership, worked target example and SOLID checks |
 | [decomposition.md](decomposition.md) | Artifact owners, phase and flow boundaries, pre-implementation review |
 | [design.md](design.md) | Build selection, source conflicts and portability |
 | [e00.md](e00.md) | [I17:E00] Workflow Decomposition: Work Package Responsibilities and Handoffs |

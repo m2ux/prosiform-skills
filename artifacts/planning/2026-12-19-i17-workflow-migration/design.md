@@ -15,7 +15,7 @@ Use one choice group for purpose and another for the harness. Each bootstrap fix
 ## Instruction library
 
 - **Problem.** The [overview](https://github.com/m2ux/workflow-server/blob/fcce61e41dab4c9be7a29308351fe0d85eb6ba00/corpus/work-package/REVIEW-MODE.md#review-mode-flow) compresses the graph. A skipped research operation, an omitted fork and a failed child leave different evidence.
-- **Design.** Use one shared coordinator with neutral phase references. Swap an entire phase when its graph changes and an artifact operation when just its implementation changes. Keep common definitions in one place. Paths below are relative to the shared library. Every pair maps a neutral reference to a sibling implementation. A substituted link retains its fragment unless the pair supplies one.
+- **Design.** Use one shared coordinator with neutral phase references. Swap an entire phase when its graph changes and an artifact operation when just its implementation changes. Keep common definitions in one place. Paths below are relative to the shared library. Use [section bindings](composition.md) for individual operations and select a whole graph when its decisions differ. A substituted link retains its fragment unless the pair supplies one.
 
 | Boundary | Shared responsibility | Development selection | Review selection |
 | --- | --- | --- | --- |
@@ -53,11 +53,13 @@ The entry imports each purpose from its own YAML file through `use`. Keep harnes
 
 | Neutral reference from the library root | Development destination | Review destination | Observable result |
 | --- | --- | --- | --- |
-| `flows/identify-target.md` | `identify-development.md` | `identify-review.md` | Verified target identity or input failure |
+| `artifacts/run/target.md#resolve-target` | `develop-target.md#resolve-target` | `review-target.md#resolve-target` | Verified target identity or input failure |
 | `phases/start.md#graph` | `start-development.md` | `start-review.md` | Bound target or recorded stop |
 | `flows/select-analysis.md` | `choose-analysis.md` | `choose-review-analysis.md` | Inline or full structural analysis |
 | `phases/disposition.md#graph` | `remediate-change.md` | `assess-review.md` | Verified evidence for submission or an explicit stop |
 | `phases/submit.md#graph` | `submit-development.md` | `submit-review.md` | Retained terminal evidence or permitted revision |
+
+The [target reader](composition.md) is the first operation shared by both builds. In the phase rows the whole-document mapping preserves the caller’s `#graph` fragment. An exact fragment mapping names its destination fragment explicitly.
 
 The procedure that owns a loop also owns its return target. For example, the development disposition can re-enter implementation. The review procedure returns a finding. A shared parent must never link directly to an unconditional development retry. Check both caller and child reachability.
 

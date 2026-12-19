@@ -3,8 +3,8 @@
   "main:library/work-package/flows/choose-analysis.md",
   "main:library/work-package/flows/repair-change.md",
   "main:library/work-package/flows/settle-development-findings.md",
-  "main:library/work-package/artifacts/remediation.md",
-  "main:library/work-package/artifacts/change-fragment.md",
+  "main:library/work-package/artifacts/implementation/remediation.md",
+  "main:library/work-package/artifacts/implementation/change-fragment.md",
   "main:trials/work-package/shims/remediation.md",
   "main:trials/work-package/cases/remediation.json",
   "main:trials/work-package/flows/remediation.md"

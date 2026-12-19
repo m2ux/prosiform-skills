@@ -2,8 +2,8 @@
   "main:library/work-package/phases/submit-review.md",
   "main:library/work-package/flows/deliver-review.md",
   "main:library/work-package/flows/finish-review.md",
-  "main:library/work-package/artifacts/review-approval.md",
-  "main:library/work-package/artifacts/review-receipt.md",
+  "main:library/work-package/artifacts/delivery/review-approval.md",
+  "main:library/work-package/artifacts/delivery/review-receipt.md",
   "main:trials/work-package/shims/review-publication.md",
   "main:trials/work-package/cases/review-publication.json",
   "main:trials/work-package/flows/review-publication.md"

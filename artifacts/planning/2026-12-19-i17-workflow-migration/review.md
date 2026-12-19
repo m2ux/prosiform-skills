@@ -29,6 +29,14 @@ Scope and design evidence bind to the revisions in the source map. A changed sou
 
 The pinned authoring runner compares the ordered selections with the compiler ledger and checks each dispatch against its recorded parent. Disposable compilation controls rejected purpose-first declaration order, an intervening linked phase and a stub shadowing the production purpose key. Harness-first order, inline dispatch and substitution of a separate read passed the compiler checks. The [foundation gate](evals.md#foundation-gate) turns these controls into delivery requirements. No native migration run has been demonstrated.
 
+## Composition review
+
+A disposable pf 0.47.0 specimen used the [target reader design](composition.md) with Codex, both purpose presets, an inline parent phase and a dispatched child with a Contract brief. Each child contained one reader. Each parent received the shared fields and replies. A sibling write operation appeared in none of the four bundles.
+
+- The build requested a choice when purpose was omitted. Selecting both returned `E_ALTERNATIVE_UNRESOLVED`. Removing the selected mapping returned `E_TARGET_NOT_FOUND`.
+- Editing only the development reader changed its child bundle and ledger files. The development parent and the review build were byte-identical.
+- These checks cover composition. The [evaluation plan](evals.md) requires behavioral and native evidence from the actual migration.
+
 ## Publication review
 
 | Epic | Priority | Starts after |
