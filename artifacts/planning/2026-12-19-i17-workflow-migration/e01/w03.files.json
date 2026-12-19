@@ -1,0 +1,18 @@
+[
+  "main:library/work-package/phases/assess-change.md",
+  "main:library/work-package/flows/audit-change.md",
+  "main:library/work-package/flows/review-code.md",
+  "main:library/work-package/flows/review-tests.md",
+  "main:library/work-package/flows/review-structure.md",
+  "main:library/work-package/flows/inspect-diff.md",
+  "main:library/work-package/artifacts/change.md",
+  "main:library/work-package/artifacts/lean-audit.md",
+  "main:library/work-package/artifacts/code-report.md",
+  "main:library/work-package/artifacts/test-report.md",
+  "main:library/work-package/artifacts/structure-report.md",
+  "main:library/work-package/artifacts/diff-index.md",
+  "main:library/work-package/artifacts/findings.md",
+  "main:library/work-package/trials/shims/review-fan.md",
+  "main:library/work-package/trials/cases/review-fan.json",
+  "main:library/work-package/trials/flows/review-fan.md"
+]

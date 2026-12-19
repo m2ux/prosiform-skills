@@ -1,0 +1,11 @@
+[
+  "main:library/work-package/phases/remediate-change.md",
+  "main:library/work-package/flows/choose-analysis.md",
+  "main:library/work-package/flows/repair-change.md",
+  "main:library/work-package/flows/settle-development-findings.md",
+  "main:library/work-package/artifacts/remediation.md",
+  "main:library/work-package/artifacts/change-fragment.md",
+  "main:library/work-package/trials/shims/remediation.md",
+  "main:library/work-package/trials/cases/remediation.json",
+  "main:library/work-package/trials/flows/remediation.md"
+]

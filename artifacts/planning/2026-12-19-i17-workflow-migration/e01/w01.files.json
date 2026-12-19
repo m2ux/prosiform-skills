@@ -1,0 +1,19 @@
+[
+  "main:library/work-package/settings.md",
+  "main:library/work-package/profiles/harness.yaml",
+  "main:library/work-package/artifacts/request.md",
+  "main:library/work-package/artifacts/target.md",
+  "main:library/work-package/artifacts/run.md",
+  "main:library/work-package/artifacts/operator-interface.md",
+  "main:library/work-package/artifacts/decision.md",
+  "main:library/work-package/artifacts/tool-result.md",
+  "main:library/work-package/artifacts/worktree.md",
+  "main:library/work-package/artifacts/authority.md",
+  "main:library/work-package/trials/profiles/recorded.yaml",
+  "main:library/work-package/trials/artifacts/tool-record.md",
+  "main:library/work-package/trials/score.py",
+  "main:library/work-package/tests/test_receipts.py",
+  "main:library/work-package/trials/shims/run-bindings.md",
+  "main:library/work-package/trials/cases/run-bindings.json",
+  "main:library/work-package/trials/flows/run-bindings.md"
+]

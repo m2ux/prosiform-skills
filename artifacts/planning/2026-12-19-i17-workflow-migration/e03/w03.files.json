@@ -1,0 +1,9 @@
+[
+  "main:library/work-package/flows/select-findings.md",
+  "main:library/work-package/flows/render-review.md",
+  "main:library/work-package/artifacts/review-summary.md",
+  "main:library/work-package/artifacts/verdict.md",
+  "main:library/work-package/trials/shims/review-summary.md",
+  "main:library/work-package/trials/cases/review-summary.json",
+  "main:library/work-package/trials/flows/review-summary.md"
+]

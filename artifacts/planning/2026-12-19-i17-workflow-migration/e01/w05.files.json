@@ -1,0 +1,19 @@
+[
+  "main:library/work-package/phases/coordinate-work.md",
+  "main:library/work-package/flows/validate-change.md",
+  "main:library/work-package/flows/check-scope.md",
+  "main:library/work-package/flows/close-work.md",
+  "main:library/work-package/artifacts/validation.md",
+  "main:library/work-package/artifacts/strategy.md",
+  "main:library/work-package/artifacts/architecture.md",
+  "main:library/work-package/artifacts/registers.md",
+  "main:library/work-package/artifacts/retrospective.md",
+  "main:library/work-package/artifacts/usage.md",
+  "main:library/work-package/artifacts/trace.md",
+  "main:library/work-package/artifacts/outcome.md",
+  "main:library/work-package/artifacts/publication.md",
+  "main:library/work-package/trials/flows/fixture-purpose.md",
+  "main:library/work-package/trials/shims/coordinator.md",
+  "main:library/work-package/trials/cases/coordinator.json",
+  "main:library/work-package/trials/flows/coordinator.md"
+]

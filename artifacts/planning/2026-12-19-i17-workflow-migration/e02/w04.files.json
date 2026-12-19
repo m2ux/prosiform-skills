@@ -1,0 +1,13 @@
+[
+  "main:library/work-package/phases/submit-development.md",
+  "main:library/work-package/flows/submit-change.md",
+  "main:library/work-package/flows/respond-to-feedback.md",
+  "main:library/work-package/flows/finish-development.md",
+  "main:library/work-package/artifacts/pull-request.md",
+  "main:library/work-package/artifacts/delivery.md",
+  "main:library/work-package/artifacts/adr.md",
+  "main:library/work-package/artifacts/documentation.md",
+  "main:library/work-package/trials/shims/delivery.md",
+  "main:library/work-package/trials/cases/delivery.json",
+  "main:library/work-package/trials/flows/delivery.md"
+]

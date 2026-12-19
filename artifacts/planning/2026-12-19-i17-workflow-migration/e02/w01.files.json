@@ -1,0 +1,14 @@
+[
+  "main:library/work-package/profiles/develop.yaml",
+  "main:library/work-package/phases/start-development.md",
+  "main:library/work-package/flows/prepare-ticket.md",
+  "main:library/work-package/flows/elicit-requirements.md",
+  "main:library/work-package/flows/confirm-plan.md",
+  "main:library/work-package/artifacts/ticket.md",
+  "main:library/work-package/artifacts/requirements.md",
+  "main:library/work-package/artifacts/task-contract.md",
+  "main:library/work-package/artifacts/development-target.md",
+  "main:library/work-package/trials/shims/development-intake.md",
+  "main:library/work-package/trials/cases/development-intake.json",
+  "main:library/work-package/trials/flows/development-intake.md"
+]

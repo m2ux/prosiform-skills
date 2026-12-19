@@ -1,0 +1,10 @@
+[
+  "main:library/work-package/phases/assess-review.md",
+  "main:library/work-package/flows/choose-review-analysis.md",
+  "main:library/work-package/flows/record-review-findings.md",
+  "main:library/work-package/artifacts/review-validation.md",
+  "main:library/work-package/artifacts/recommendations.md",
+  "main:library/work-package/trials/shims/review-disposition.md",
+  "main:library/work-package/trials/cases/review-disposition.json",
+  "main:library/work-package/trials/flows/review-disposition.md"
+]

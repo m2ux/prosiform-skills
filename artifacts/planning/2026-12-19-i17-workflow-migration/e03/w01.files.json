@@ -1,0 +1,14 @@
+[
+  "main:library/work-package/profiles/review.yaml",
+  "main:library/work-package/phases/start-review.md",
+  "main:library/work-package/flows/bind-review.md",
+  "main:library/work-package/flows/triage-feedback.md",
+  "main:library/work-package/flows/prepare-baseline.md",
+  "main:library/work-package/artifacts/review-target.md",
+  "main:library/work-package/artifacts/prior-feedback.md",
+  "main:library/work-package/artifacts/baseline.md",
+  "main:library/work-package/artifacts/reference-plan.md",
+  "main:library/work-package/trials/shims/review-intake.md",
+  "main:library/work-package/trials/cases/review-intake.json",
+  "main:library/work-package/trials/flows/review-intake.md"
+]
