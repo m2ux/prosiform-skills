@@ -4,14 +4,15 @@ Settle the artifact model first. Match each input to its producer, then draw the
 
 ## Folder responsibilities
 
+The [repository layout](layout.md) separates production instructions from skill entry points, tests and trial material.
+
 | Under `library/work-package/` | Owns |
 | --- | --- |
 | `workflow.md` | Operator Contract, purpose and harness choices, start and finish. Each top-level skill outside the library fixes one purpose. |
 | `settings.md`, `profiles/` | Static values and cohesive alternatives. The harness supplies capability mappings. Purpose selects implementations with run-scoped substitutions. |
 | `artifacts/` | One subject per definition. Template, fields, rules and operations for reading, creating, checking and updating that subject. A message and the interface that delivers it have separate owners. |
-| `phases/` | Same-agent segments of the coordinator. Use → for a separate bundle. The parent keeps authority, interaction and continuation. |
+| `phases/` | Same-agent segments of the coordinator. Compose dispatching phases inline so ⇉ belongs to the actual parent bundle. Use → for same-agent segments that do not dispatch. The parent keeps authority, interaction and continuation. |
 | `flows/` | A focused reusable procedure. Compose a local procedure inline. Use ⇉ for isolated work with a brief, Given, Leaves, Answers and drawn failure routes. |
-| `tests/`, `trials/` | Deterministic checks, profiles, shims, recordings, contract-preserving doubles, oracles and native execution evidence. A script owns deterministic work only. |
 
 ## Artifact roots
 
@@ -57,9 +58,9 @@ This is the design overview. The detailed phase graphs specialize the outgoing e
 | 09, 16 | Assess change → audit and choose analysis | Development can simplify and remeasure. Complex review selects full analysis. |
 | 17, 18, 19, 10 | Review code, structure and tests → inspect diff and join | Correlate all replies. For full analysis consume the child manifest and definitive findings at the join. Record diff attestations. |
 | 11, 12 | Validate change and check scope | Return actual suite status. Development repairs, retries or revisits the plan. Review retains errors and raises selected findings. |
-| 13 | Submit development or submit review | Development handles input, abort, revision and remote state. Review reconciles the operator-approved summary with the receipt. |
+| 13 | Submit development or submit review | Development handles input, abort, revision and remote state. Review retains outputs locally or reconciles an approved publication with its receipt. |
 | 14 | Close work | Retain registers, verify artifact links, clean up owned resources and present the evidenced outcome. |
 
 ## Review gate
 
-Trace each step through its routines and inherited technique instructions to the artifact operation it invokes. Record the condition, actual input, answer, writer, consumer, authority and test. Check alternate route closures in both directions. A slot is interchangeable only when the caller can consume every legal answer. Where the successor set changes, select the enclosing procedure. Reject any unreachable outcome, duplicate writer or missing negative case.
+Trace each step through its routines and inherited technique instructions to the artifact operation it invokes. Record the condition, actual input, answer, writer, consumer, authority and test. Check alternate route closures in both directions. A slot is interchangeable only when the caller can consume every legal answer. Where the successor set changes, select the enclosing procedure. Map each operation, phase, child and handoff to positive and adverse cases with an independent oracle. Reject any unreachable outcome, duplicate writer or missing negative case.

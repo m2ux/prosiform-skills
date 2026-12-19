@@ -1,10 +1,13 @@
 [
-  "main:library/work-package/phases/submit-review.md",
-  "main:library/work-package/flows/deliver-review.md",
-  "main:library/work-package/flows/finish-review.md",
-  "main:library/work-package/artifacts/review-approval.md",
-  "main:library/work-package/artifacts/review-receipt.md",
-  "main:library/work-package/trials/shims/review-publication.md",
-  "main:library/work-package/trials/cases/review-publication.json",
-  "main:library/work-package/trials/flows/review-publication.md"
+  "main:library/work-package/phases/submit-development.md",
+  "main:library/work-package/flows/submit-change.md",
+  "main:library/work-package/flows/respond-to-feedback.md",
+  "main:library/work-package/flows/finish-development.md",
+  "main:library/work-package/artifacts/pull-request.md",
+  "main:library/work-package/artifacts/delivery.md",
+  "main:library/work-package/artifacts/adr.md",
+  "main:library/work-package/artifacts/documentation.md",
+  "main:trials/work-package/shims/delivery.md",
+  "main:trials/work-package/cases/delivery.json",
+  "main:trials/work-package/flows/delivery.md"
 ]

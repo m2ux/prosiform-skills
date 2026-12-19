@@ -3,7 +3,7 @@
 ## Entry points
 
 - **Problem.** [Activation](https://github.com/m2ux/workflow-server/blob/fcce61e41dab4c9be7a29308351fe0d85eb6ba00/corpus/work-package/activities/01-start-work-package.yaml#L229-L352) infers intent and leaves a flag in session state. Fourteen activity definitions mention it. Even a selected review can still reach code that writes to the branch.
-- **Design.** Install `skills/work-package-develop/SKILL.md` or `skills/work-package-review/SKILL.md` alongside `library/work-package/`. Each describes its trigger, resolves the library from its own location, compiles the same entry with its fixed alternative and follows the exact emitted root. Supply the operator's original instruction verbatim. Keep paths, artifact roots, harness and retrieved PR data as separate bindings. A missing PR prompts for the PR alone.
+- **Design.** Follow the [repository layout](layout.md). Install `skills/work-package-develop/SKILL.md` or `skills/work-package-review/SKILL.md` alongside `library/work-package/`. Each describes its trigger, resolves the library from its own location, compiles the same entry with its fixed alternative and follows the exact emitted root. Supply the operator's original instruction verbatim. Keep paths, artifact roots, harness and retrieved PR data as separate bindings. A missing PR prompts for the PR alone.
 
 | Caller | Link passed to pf from the library directory | Product |
 | --- | --- | --- |
@@ -25,7 +25,7 @@ Use one choice group for purpose and another for the harness. Each bootstrap fix
 | Assess | Lean audit, structural pipeline, code, tests, diff, findings and validation evidence | Rework, fix and rerun | Report blockers, failures and recommendations |
 | Finish | Artifact integrity, registers, retrospective and cleanup | Delivery, revision, private push or stop | Select findings, confirm exact summary and retain disposition |
 
-Use [run scope](https://github.com/m2ux/prosiform/blob/f3df36b63e9fa07f889291181790d5b1b5e2c481/docs/writing/substitution.md#scope) on the actual compilation entry. The mapping reaches composed sections, dispatched briefs and child bundles. A deferred compilation starts a new run. Keep mode-dependent instructions within the original bundle set. Trial shims bind the same production profiles and add isolated stubs at the original keys. Substitution happens once. A second pair aimed at a replacement cannot redirect the original reference.
+Use [run scope](https://github.com/m2ux/prosiform/blob/f3df36b63e9fa07f889291181790d5b1b5e2c481/docs/writing/substitution.md#scope) on the actual compilation entry. The mapping reaches composed sections, dispatched briefs and child bundles. A deferred compilation starts a new run. Keep mode-dependent instructions within the original bundle set. Trial shims import the production profiles. Keep the purpose operation real and stub a separate dependency below it at its own original key. Substitution happens once. A second pair aimed at a replacement cannot redirect the original reference.
 
 ## Mechanics to preserve
 
@@ -40,12 +40,12 @@ Use [run scope](https://github.com/m2ux/prosiform/blob/f3df36b63e9fa07f889291181
 | [Optional skip](https://github.com/m2ux/workflow-server/blob/fcce61e41dab4c9be7a29308351fe0d85eb6ba00/corpus/work-package/activities/15-codebase-comprehension.yaml) can bypass analysis | Review always derives expected changes at the base and resets to the verified PR head. A skipped research branch still supplies its empty result when the fan runs. |
 | [Branch sync](https://github.com/m2ux/workflow-server/blob/fcce61e41dab4c9be7a29308351fe0d85eb6ba00/corpus/work-package/activities/06-plan-prepare.yaml#L272-L283) and [change fragments](https://github.com/m2ux/workflow-server/blob/fcce61e41dab4c9be7a29308351fe0d85eb6ba00/corpus/work-package/activities/12-strategic-review.yaml#L175-L199) can write | Development owns sync, ticket mutation, fragment creation and cleanup. Review records gaps using a disposable checkout. Compare refs, files and tool receipts, including ignored and untracked files. |
 | [Critical blocker](https://github.com/m2ux/workflow-server/blob/fcce61e41dab4c9be7a29308351fe0d85eb6ba00/corpus/work-package/activities/10-post-impl-review.yaml#L369-L373) returns to implementation | Development returns for rework. Review carries the blocker into the findings and verdict, with no route to the implementer. |
-| [Approval](https://github.com/m2ux/workflow-server/blob/fcce61e41dab4c9be7a29308351fe0d85eb6ba00/corpus/work-package/activities/13-submit-for-review.yaml#L149-L238) can set a posted flag before the API answers | Distinguish confirmation from receipt. Refine asks again. Skip keeps the summary local. A failed or stale write cannot produce a posted result. Reconcile live edits before replacement. |
+| [Approval](https://github.com/m2ux/workflow-server/blob/fcce61e41dab4c9be7a29308351fe0d85eb6ba00/corpus/work-package/activities/13-submit-for-review.yaml#L149-L238) can set a posted flag before the API answers | Distinguish confirmation from receipt. Refine asks again. Keep local retains all reports and the summary without any remote writes from intake through closeout. Defer every push, upload and mutation until explicit publication approval. A failed or stale write cannot produce a posted result. Reconcile live edits before replacement. |
 | [Completion](https://github.com/m2ux/workflow-server/blob/fcce61e41dab4c9be7a29308351fe0d85eb6ba00/corpus/work-package/activities/14-complete.yaml) also follows abort and private push | Report the verified terminal state. A PR awaiting disposition is open. A failed run retains evidence. Clean up only worktrees owned by the run. |
 
 ## Compiler inspection
 
-A disposable pf 0.47.0 specimen used a choice group mapping one shared child link to development or review. Both child bundles retained a common section and only the selected operation. No selection prompted for a choice and a dual selection failed. A trial stub at the same key took precedence and reported the shadowed production pair. This checks the mechanism only. It establishes neither a compiled migration nor native execution.
+A disposable pf 0.47.0 specimen used a choice group mapping one shared child link to development or review. Both child bundles retained a common section and only the selected operation. No selection prompted for a choice and a dual selection failed. A trial stub at the same key took precedence and reported the shadowed production pair. The authoring runner rejects that shadowed binding. Keep the specimen as a refusal case. It establishes neither a compiled migration nor native execution.
 
 ## Profile bindings
 
@@ -53,6 +53,7 @@ The entry imports each purpose from its own YAML file through `use`. Keep harnes
 
 | Neutral reference from the library root | Development destination | Review destination | Observable result |
 | --- | --- | --- | --- |
+| `flows/identify-target.md` | `identify-development.md` | `identify-review.md` | Verified target identity or input failure |
 | `phases/start.md#graph` | `start-development.md` | `start-review.md` | Bound target or recorded stop |
 | `flows/select-analysis.md` | `choose-analysis.md` | `choose-review-analysis.md` | Inline or full structural analysis |
 | `phases/disposition.md#graph` | `remediate-change.md` | `assess-review.md` | Verified evidence for submission or an explicit stop |

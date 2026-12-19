@@ -5,15 +5,16 @@
 - The tracker and target are m2ux/prosiform-skills. The upstream Work Package is read-only. The Skills Development board holds one initiative with separate epic issues.
 - Use the shared initiative branch `i17/main` for combined review after the isolated and native evidence passes. Planning records go directly to engineering. No lanes. Development and review can proceed in parallel after their common prerequisites.
 - The decomposition review precedes executable work. Operator authority stays with the parent. Shared procedures and variant contracts follow the Prosiform authoring guidance.
+- The [canonical repository layout](layout.md) keeps shared instructions outside the two thin skills. Keep local covers the entire review run, including report retention, retries and closeout.
 
 ## Goal trace
 
 | Goal clause | Initiative | Epics | Epic criteria | Requirement |
 | --- | --- | --- | --- | --- |
-| Build two portable skills from one library | AC1 | E00, E01, E02, E03, E04 | E00 AC1–AC6, E01 AC1–AC3 and AC11, E02 AC1, E03 AC1, E04 AC1–AC3 | Selection, portable installation and decomposition |
-| Preserve decisions and observable outcomes | AC2 | E00–E04 | E00 AC1–AC6, E01 AC4–AC12, E02 AC1–AC9, E03 AC1–AC12, E04 AC4 | Source-based routing, delivery and disposition |
-| Protect the reviewed revision | AC3 | E00, E01, E03, E04 | E00 AC3–AC6, E01 AC2–AC3 and AC6, E03 AC1–AC12, E04 AC2 and AC4 | Author control, independent evidence and explicit publication |
-| Evaluate the parts before integration | AC4 | E00–E04 | E00 AC7, E01 AC1–AC12, E02 AC1–AC9, E03 AC1–AC12, E04 AC4–AC6 | Isolated trials and native evidence |
+| Install two thin skills over one external library | AC1 | E00–E05 | E00 AC1–AC7, E01 AC1–AC5, E02 AC1–AC3 and AC11, E03 AC1, E04 AC1, E05 AC1–AC3 | Layout, selection and relocation |
+| Preserve decisions and observable outcomes | AC2 | E00–E05 | E00 AC1–AC7, E01 AC3 and AC7–AC8, E02 AC4–AC12, E03 AC1–AC9, E04 AC1–AC12, E05 AC4 | Source-based routing, delivery and disposition |
+| Protect the reviewed revision and local outputs | AC3 | E00, E01, E02, E04, E05 | E00 AC3–AC7, E01 AC6 and AC9, E02 AC2–AC3 and AC6, E04 AC1–AC12, E05 AC2 and AC4 | Author control, zero remote writes for Keep local and explicit publication |
+| Evaluate the parts before integration | AC4 | E00–E05 | E00 AC8, E01 AC1–AC9, E02 AC1–AC12, E03 AC1–AC9, E04 AC1–AC12, E05 AC4–AC6 | Isolated trials and native evidence |
 
 ## Ranked risks
 
@@ -24,16 +25,21 @@
 
 Scope and design evidence bind to the revisions in the source map. A changed source, profile or consumer requires a fresh affected-case review.
 
+## Foundation review
+
+The pinned authoring runner compares the ordered selections with the compiler ledger and checks each dispatch against its recorded parent. Disposable compilation controls rejected purpose-first declaration order, an intervening linked phase and a stub shadowing the production purpose key. Harness-first order, inline dispatch and substitution of a separate read passed the compiler checks. The [foundation gate](evals.md#foundation-gate) turns these controls into delivery requirements. No native migration run has been demonstrated.
+
 ## Publication review
 
 | Epic | Priority | Starts after |
 | --- | ---: | --- |
-| [Workflow Decomposition](https://github.com/m2ux/prosiform-skills/issues/13) | 4 | Source baseline |
-| [Shared Library](https://github.com/m2ux/prosiform-skills/issues/14) | 3 | Approved decomposition |
+| [Workflow Decomposition](https://github.com/m2ux/prosiform-skills/issues/13) | 5 | Source baseline |
+| [Executable Foundation](https://github.com/m2ux/prosiform-skills/issues/18) | 4 | Approved decomposition |
+| [Shared Library](https://github.com/m2ux/prosiform-skills/issues/14) | 3 | Native foundation evidence |
 | [Development Path](https://github.com/m2ux/prosiform-skills/issues/15) | 2 | Shared coordinator |
 | [Review Path](https://github.com/m2ux/prosiform-skills/issues/16) | 2 | Shared coordinator |
 | [Skill Entry Points](https://github.com/m2ux/prosiform-skills/issues/17) | 1 | Both purpose profiles |
 
 The issue bodies, task plans and inventories form the planning baseline. The [initiative](https://github.com/m2ux/prosiform-skills/issues/12) and its epic rows own delivery progress. The decomposition review confirms the proposed file boundaries before implementation.
 
-Work Planner read back all six issue bodies and labels. The format checks reported no corrections or decisions. The dependency check covered 18 task plans with adjacent inventories and found no ordering, joining, numbering or file conflicts. Both branches of work have equal priority. The combined review targets main through `i17/main`. No migration trial is claimed by these planning checks.
+The dependency graph covers 21 tasks. E01 establishes the shared entry, repository README and purpose profiles. E03 and E04 extend their own profile independently. E05 connects the entry to the complete coordinator and finishes installation documentation. The explicit dependencies separate these edits. Development and review share no files. The combined review targets main through `i17/main`.

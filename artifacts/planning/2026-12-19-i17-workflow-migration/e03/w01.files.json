@@ -1,14 +1,14 @@
 [
-  "main:library/work-package/profiles/review.yaml",
-  "main:library/work-package/phases/start-review.md",
-  "main:library/work-package/flows/bind-review.md",
-  "main:library/work-package/flows/triage-feedback.md",
-  "main:library/work-package/flows/prepare-baseline.md",
-  "main:library/work-package/artifacts/review-target.md",
-  "main:library/work-package/artifacts/prior-feedback.md",
-  "main:library/work-package/artifacts/baseline.md",
-  "main:library/work-package/artifacts/reference-plan.md",
-  "main:library/work-package/trials/shims/review-intake.md",
-  "main:library/work-package/trials/cases/review-intake.json",
-  "main:library/work-package/trials/flows/review-intake.md"
+  "main:library/work-package/profiles/develop.yaml",
+  "main:library/work-package/phases/start-development.md",
+  "main:library/work-package/flows/prepare-ticket.md",
+  "main:library/work-package/flows/elicit-requirements.md",
+  "main:library/work-package/flows/confirm-plan.md",
+  "main:library/work-package/artifacts/ticket.md",
+  "main:library/work-package/artifacts/requirements.md",
+  "main:library/work-package/artifacts/task-contract.md",
+  "main:library/work-package/artifacts/development-target.md",
+  "main:trials/work-package/shims/development-intake.md",
+  "main:trials/work-package/cases/development-intake.json",
+  "main:trials/work-package/flows/development-intake.md"
 ]

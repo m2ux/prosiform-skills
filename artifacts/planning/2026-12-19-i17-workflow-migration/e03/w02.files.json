@@ -1,10 +1,12 @@
 [
-  "main:library/work-package/phases/assess-review.md",
-  "main:library/work-package/flows/choose-review-analysis.md",
-  "main:library/work-package/flows/record-review-findings.md",
-  "main:library/work-package/artifacts/review-validation.md",
-  "main:library/work-package/artifacts/recommendations.md",
-  "main:library/work-package/trials/shims/review-disposition.md",
-  "main:library/work-package/trials/cases/review-disposition.json",
-  "main:library/work-package/trials/flows/review-disposition.md"
+  "main:library/work-package/phases/build-change.md",
+  "main:library/work-package/flows/implement-tasks.md",
+  "main:library/work-package/flows/write-contract-tests.md",
+  "main:library/work-package/flows/join-implementation.md",
+  "main:library/work-package/artifacts/implementation.md",
+  "main:library/work-package/artifacts/contract-suite.md",
+  "main:library/work-package/artifacts/provenance.md",
+  "main:trials/work-package/shims/implementation-join.md",
+  "main:trials/work-package/cases/implementation-join.json",
+  "main:trials/work-package/flows/implementation-join.md"
 ]

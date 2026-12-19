@@ -1,13 +1,13 @@
 [
-  "main:library/work-package/phases/submit-development.md",
-  "main:library/work-package/flows/submit-change.md",
-  "main:library/work-package/flows/respond-to-feedback.md",
-  "main:library/work-package/flows/finish-development.md",
-  "main:library/work-package/artifacts/pull-request.md",
-  "main:library/work-package/artifacts/delivery.md",
-  "main:library/work-package/artifacts/adr.md",
-  "main:library/work-package/artifacts/documentation.md",
-  "main:library/work-package/trials/shims/delivery.md",
-  "main:library/work-package/trials/cases/delivery.json",
-  "main:library/work-package/trials/flows/delivery.md"
+  "main:library/work-package/flows/run-prism.md",
+  "main:library/work-package/flows/analyse-subsystems.md",
+  "main:library/work-package/flows/challenge-structure.md",
+  "main:library/work-package/flows/verify-structure.md",
+  "main:library/work-package/flows/synthesise-structure.md",
+  "main:library/work-package/artifacts/structural-pass.md",
+  "main:library/work-package/artifacts/prism-manifest.md",
+  "main:library/work-package/artifacts/structural-evidence.md",
+  "main:trials/work-package/shims/structural-analysis.md",
+  "main:trials/work-package/cases/structural-analysis.json",
+  "main:trials/work-package/flows/structural-analysis.md"
 ]

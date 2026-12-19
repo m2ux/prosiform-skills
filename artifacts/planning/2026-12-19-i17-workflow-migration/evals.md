@@ -2,6 +2,19 @@
 
 Use the [authoring trial rules](https://github.com/m2ux/prosiform-skills/blob/acbfc0dc11f21f310bb74e72526e8399229b7499/skills/prosiform-authoring/references/trials.md) and [release artifacts](https://github.com/m2ux/prosiform-skills/blob/acbfc0dc11f21f310bb74e72526e8399229b7499/skills/prosiform-authoring/artifacts/trial-package.md). Freeze the expected outcomes before implementation. Compare behavior to the [source map](sources.md) and explicit [conflict decisions](design.md#conflicts-resolved-in-the-plan).
 
+## Foundation gate
+
+Use the [repository layout](layout.md#trial-packaging) to stage the real entry and both profiles. Record each boundary from the decomposition in the case catalogue. A task may require several separate cases and shims. Match coverage by operation, phase, child and handoff.
+
+| Check | Required result | Rejection control |
+| --- | --- | --- |
+| [Preflight](https://github.com/m2ux/prosiform-skills/blob/acbfc0dc11f21f310bb74e72526e8399229b7499/skills/prosiform-authoring/scripts/trial_preflight.py#L125-L137) and [selection](https://github.com/m2ux/prosiform-skills/blob/acbfc0dc11f21f310bb74e72526e8399229b7499/skills/prosiform-authoring/scripts/trial_run.py#L58-L81) | Harness first in declaration and case order. The compiler ledger matches the complete released preset list. | A purpose-first ledger for a harness-first case fails. |
+| Dispatch | Compose the dispatching phase inline. The actual parent ledger records the direct child, its model and its bundle. | A linked phase that hides the edge from the released parent fails. |
+| [Isolation](https://github.com/m2ux/prosiform-skills/blob/acbfc0dc11f21f310bb74e72526e8399229b7499/skills/prosiform-authoring/scripts/trial_run.py#L99-L105) | Keep the selected operation and replace only its independent read. Check the exact expected substitutions and diagnostics. | Shadowing an active purpose key produces `W_SUBST_UNUSED` and fails. |
+| Native execution | Each purpose returns the correct identity and propagates a hidden child failure in separate fresh runs. | A missing result, tampered receipt or unauthorized write fails independent scoring. |
+
+Require released, observed parent and child evidence before E02. A compile-only result or unavailable harness leaves the gate open. Rerun affected cases when the coordinator or profiles grow. The installed route trials remain a separate E05 requirement.
+
 ## Isolated cases
 
 The linked [source specimens](https://github.com/m2ux/workflow-server/tree/fcce61e41dab4c9be7a29308351fe0d85eb6ba00/corpus/specimens) seed the cases. Add the omissions below. Every implementation row owns its own tests and isolated trials.
@@ -24,9 +37,9 @@ The linked [source specimens](https://github.com/m2ux/workflow-server/tree/fcce6
 ## Evidence and release
 
 1. **Source review.** Pin compiler, authoring rules and candidate head. Review changed definitions, callers, consumers and artifact links before each epic handoff. Verify the scorer rejects an altered route, missing status and unauthorized write.
-2. **Compilation.** Compile both fixed entries for every declared harness and all composable shim selections. Record exit codes, expected diagnostics, exact root and child hashes. Inspect actual operations and their originating definitions. Reject unresolved links, wrong variants, unexpected warnings, excessive dispatch depth and stale server dependencies. A deliberately shadowed production key has a named diagnostic expectation.
+2. **Compilation.** Compile both fixed entries for every declared harness and all composable shim selections. Record exit codes, expected diagnostics, exact root and child hashes. Inspect actual operations and their originating definitions. Reject unresolved links, wrong variants, unexpected warnings, excessive dispatch depth and stale server dependencies. Use a shadowed production key only in the rejection suite.
 3. **Seam trials.** Start at the nearest real caller. Keep the target real. Use a stub preset for unrelated descendants with identical Contracts and required placeholder outputs. Inject a hidden failure inside a real child. Freeze fixtures, observer, scorer, permitted tools and release record. Repeat each case in fresh contexts. Retain failed attempts and retries.
 4. **Transport.** Calibrate actual tool invocation separately in a disposable environment. Separate recorded replies from transport results. Capture cwd, arguments, actual exit, observed changes and receipts. Never use a live customer PR for the eval.
-5. **Native routes.** After isolated cases hold, run development success and targeted rework, review posting and local skip, plus a blocker and a failed write in controlled fixtures. Use fresh roots and child contexts. Compare tool receipts, file and ref diffs, event bytes, returned states and parent-child identities. Preserve source, bundles, model, effort, durations and actual usage. A host refusal leaves the case unverified.
+5. **Native routes.** After isolated cases hold, run development success and targeted rework, review posting and Keep local, plus a blocker and a failed write in controlled fixtures. Use fresh roots and child contexts. Compare tool receipts, file and ref diffs, event bytes, returned states and parent-child identities. For Keep local, verify all reports and summary bytes are readable locally and count every attempted remote mutation from intake through cleanup, including retries. Require zero. Preserve source, bundles, model, effort, durations and actual usage. A host refusal leaves the case unverified.
 
 The merge gate requires a matching expected result for every released case, complete evidence for every required handoff, zero unauthorized writes and no unresolved authoring findings. Separate compilation, fixture tests, transport and native reports. A changed instruction invalidates the affected evidence.

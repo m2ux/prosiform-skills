@@ -1,11 +1,14 @@
 [
-  "main:library/work-package/workflow.md",
-  "main:skills/work-package-develop/SKILL.md",
-  "main:skills/work-package-review/SKILL.md",
-  "main:README.md",
-  "main:library/work-package/tests/test_builds.py",
-  "main:library/work-package/tests/expected-bundles.json",
-  "main:library/work-package/trials/shims/build-selection.md",
-  "main:library/work-package/trials/cases/build-selection.json",
-  "main:library/work-package/trials/flows/build-selection.md"
+  "main:library/work-package/profiles/review.yaml",
+  "main:library/work-package/phases/start-review.md",
+  "main:library/work-package/flows/bind-review.md",
+  "main:library/work-package/flows/triage-feedback.md",
+  "main:library/work-package/flows/prepare-baseline.md",
+  "main:library/work-package/artifacts/review-target.md",
+  "main:library/work-package/artifacts/prior-feedback.md",
+  "main:library/work-package/artifacts/baseline.md",
+  "main:library/work-package/artifacts/reference-plan.md",
+  "main:trials/work-package/shims/review-intake.md",
+  "main:trials/work-package/cases/review-intake.json",
+  "main:trials/work-package/flows/review-intake.md"
 ]

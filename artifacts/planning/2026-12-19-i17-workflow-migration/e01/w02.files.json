@@ -1,19 +1,10 @@
 [
-  "main:library/work-package/phases/discover-change.md",
-  "main:library/work-package/flows/classify-request.md",
-  "main:library/work-package/flows/comprehend-code.md",
-  "main:library/work-package/flows/challenge-concerns.md",
-  "main:library/work-package/flows/research.md",
-  "main:library/work-package/flows/analyse-change.md",
-  "main:library/work-package/flows/settle-assumptions.md",
-  "main:library/work-package/artifacts/design.md",
-  "main:library/work-package/artifacts/comprehension.md",
-  "main:library/work-package/artifacts/research.md",
-  "main:library/work-package/artifacts/analysis.md",
-  "main:library/work-package/artifacts/assumptions.md",
-  "main:library/work-package/artifacts/plan.md",
-  "main:library/work-package/artifacts/test-plan.md",
-  "main:library/work-package/trials/shims/discovery.md",
-  "main:library/work-package/trials/cases/discovery.json",
-  "main:library/work-package/trials/flows/discovery.md"
+  "main:library/work-package/phases/verify-target.md",
+  "main:library/work-package/flows/verify-target.md",
+  "main:trials/work-package/profiles/isolated.yaml",
+  "main:trials/work-package/flows/record-target.md",
+  "main:tests/work-package/test_trial_compatibility.py",
+  "main:trials/work-package/shims/dispatch-contract.md",
+  "main:trials/work-package/cases/dispatch-contract.json",
+  "main:trials/work-package/flows/dispatch-contract.md"
 ]

@@ -1,0 +1,10 @@
+[
+  "main:trials/work-package/README.md",
+  "main:trials/work-package/routes/develop.json",
+  "main:trials/work-package/routes/review.json",
+  "main:trials/work-package/verify_routes.py",
+  "main:tests/work-package/test_route_evidence.py",
+  "main:trials/work-package/shims/installed-routes.md",
+  "main:trials/work-package/cases/installed-routes.json",
+  "main:trials/work-package/flows/installed-routes.md"
+]

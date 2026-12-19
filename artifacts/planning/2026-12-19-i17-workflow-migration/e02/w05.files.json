@@ -12,8 +12,8 @@
   "main:library/work-package/artifacts/trace.md",
   "main:library/work-package/artifacts/outcome.md",
   "main:library/work-package/artifacts/publication.md",
-  "main:library/work-package/trials/flows/fixture-purpose.md",
-  "main:library/work-package/trials/shims/coordinator.md",
-  "main:library/work-package/trials/cases/coordinator.json",
-  "main:library/work-package/trials/flows/coordinator.md"
+  "main:trials/work-package/flows/fixture-purpose.md",
+  "main:trials/work-package/shims/coordinator.md",
+  "main:trials/work-package/cases/coordinator.json",
+  "main:trials/work-package/flows/coordinator.md"
 ]

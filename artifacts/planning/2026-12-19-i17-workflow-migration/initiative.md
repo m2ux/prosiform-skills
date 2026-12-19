@@ -17,8 +17,10 @@ The current workflow spreads the choice of work across the run.
 
 - **Decompose the work first.**
   Assign each artifact, operation, phase and flow an owner. Trace every route and failure to its inputs, outputs and isolated evaluation.
+- **Prove the entry and runner.**
+  Build a small working route for each purpose. Require successful native trials of both routes and their failure exits before expanding the library.
 - **Bind the purpose at build time.**
-  Use separate thin skills to select Prosiform presets over shared instructions. Keep the reviewed revision read-only and retain the development repair cycle.
+  Place both thin skills under `skills/` and select Prosiform presets from one sibling `library/work-package/` tree. Keep the reviewed revision read-only and retain the development repair cycle.
 - **Verify each handoff.**
   Test the smallest relevant part with controlled neighbours. Require observed execution of both installed routes before the combined merge.
 
@@ -27,14 +29,15 @@ The current workflow spreads the choice of work across the run.
 | Epic | Description | Coverage | Depends on | Done |
 | --- | --- | --- | --- | --- |
 | [E00](https://github.com/m2ux/prosiform-skills/issues/13) | Workflow Decomposition | AC1, AC2, AC3, AC4 |  |  |
-| [E01](https://github.com/m2ux/prosiform-skills/issues/14) | Shared Library | AC1, AC2, AC3, AC4 | [E00](https://github.com/m2ux/prosiform-skills/issues/13) |  |
-| [E02](https://github.com/m2ux/prosiform-skills/issues/15) | Development Path | AC1, AC2, AC4 | [E01](https://github.com/m2ux/prosiform-skills/issues/14) |  |
-| [E03](https://github.com/m2ux/prosiform-skills/issues/16) | Review Path | AC1, AC2, AC3, AC4 | [E01](https://github.com/m2ux/prosiform-skills/issues/14) |  |
-| [E04](https://github.com/m2ux/prosiform-skills/issues/17) | Skill Entry Points | AC1, AC2, AC3, AC4 | [E02](https://github.com/m2ux/prosiform-skills/issues/15), [E03](https://github.com/m2ux/prosiform-skills/issues/16) |  |
+| [E01](https://github.com/m2ux/prosiform-skills/issues/18) | Executable Foundation | AC1, AC2, AC3, AC4 | [E00](https://github.com/m2ux/prosiform-skills/issues/13) |  |
+| [E02](https://github.com/m2ux/prosiform-skills/issues/14) | Shared Library | AC1, AC2, AC3, AC4 | [E01](https://github.com/m2ux/prosiform-skills/issues/18) |  |
+| [E03](https://github.com/m2ux/prosiform-skills/issues/15) | Development Path | AC1, AC2, AC4 | [E02](https://github.com/m2ux/prosiform-skills/issues/14) |  |
+| [E04](https://github.com/m2ux/prosiform-skills/issues/16) | Review Path | AC1, AC2, AC3, AC4 | [E02](https://github.com/m2ux/prosiform-skills/issues/14) |  |
+| [E05](https://github.com/m2ux/prosiform-skills/issues/17) | Skill Entry Points | AC1, AC2, AC3, AC4 | [E03](https://github.com/m2ux/prosiform-skills/issues/15), [E04](https://github.com/m2ux/prosiform-skills/issues/16) |  |
 
 ## Acceptance Criteria
 
-- [ ] **AC1.** Each installed skill exposes only its intended route from the common library in the relocated bundle comparison.
+- [ ] **AC1.** Each single or paired installation exposes only the requested route from one library outside the skill folders in the relocation audit.
 - [ ] **AC2.** Each route reaches the expected work package outcome in the source-based native replay.
 - [ ] **AC3.** Independent review leaves the reviewed change untouched in the mutation audit.
 - [ ] **AC4.** Each required handoff has a reproducible isolated result in the trial evidence audit.
@@ -47,6 +50,7 @@ The current workflow spreads the choice of work across the run.
 
 ## References
 
-- **R1.** **Source.** [Migration requirements](https://github.com/m2ux/prosiform-skills/blob/3dfcb29b4dd02bdc727fb149638abb75a93e51a3/artifacts/planning/2026-12-19-i17-workflow-migration/scope.md) — Required outcomes and boundaries.
+- **R1.** **Source.** [Migration requirements](https://github.com/m2ux/prosiform-skills/blob/f22ded7ed6a1389e1eb73d1560054820a5490538/artifacts/planning/2026-12-19-i17-workflow-migration/scope.md) — Required outcomes and boundaries.
 - **R2.** [Planning record](https://github.com/m2ux/prosiform-skills/blob/engineering/artifacts/planning/2026-12-19-i17-workflow-migration/README.md) — Source map, decomposition, evaluations and work items.
 - **R3.** [Work Package graph](https://github.com/m2ux/workflow-server/blob/fcce61e41dab4c9be7a29308351fe0d85eb6ba00/corpus/work-package/workflow.yaml#L178-L256) — Activity destinations.
+- **R4.** [Repository layout](https://github.com/m2ux/prosiform-skills/blob/engineering/artifacts/planning/2026-12-19-i17-workflow-migration/layout.md) — Installation and ownership.

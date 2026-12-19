@@ -1,0 +1,11 @@
+[
+  "main:library/work-package/workflow.md",
+  "main:skills/work-package-develop/SKILL.md",
+  "main:skills/work-package-review/SKILL.md",
+  "main:README.md",
+  "main:tests/work-package/test_builds.py",
+  "main:tests/work-package/expected-bundles.json",
+  "main:trials/work-package/shims/build-selection.md",
+  "main:trials/work-package/cases/build-selection.json",
+  "main:trials/work-package/flows/build-selection.md"
+]
