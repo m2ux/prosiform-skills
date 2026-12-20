@@ -34,7 +34,8 @@ The rules for a stage's opening line, its Contract and the hand-over to a dispat
 - **The Contract is shared.** Dispatcher and dispatchee read the same Contract. Its items state shared inputs, outputs and outcomes in declarative phrases, without addressing either reader or directing an action.
 - **A Given is met by its dispatcher.** Every input a stage's Given names is in its dispatcher's Given or is produced by its dispatcher's steps, so a dispatcher never hands over what it was never given.
 - **A helper's runtime-bound input is declared where it is consumed.** Declare it in every consuming stage's Given and in each matching stand-in; the dispatcher's Given alone does not carry it.
-- **A stage's Given names every input its references send it to read.** An input a linked reference directs the stage to read is an item of the stage's Given.
+- **A stage's Given names every runtime input its references read.** A value produced by a stage belongs in the consuming stage's Given.
+- **An entry binds settings fixed for the run.** With a compiler that supports Structured Keys, select an entry preset that declares the settings file with `data.scope: run`. Link to the setting's key in the consuming step, such as a script directory at `settings.yaml#/script-root`. The compiler puts the value in that stage's bundle. The stage's Given holds the runtime inputs it receives from its caller.
 - **The Contract carries the interface.** Every input a stage takes, every output it leaves, with its filename and folder, and every answer its caller reads stand in its Given, Leaves and Answers, and its Leaves list everything the run leaves behind. A step binds those items and never restates them, and a dispatcher reads a child's outputs through the child's Answers and Leaves, never through prose describing where they land.
 - **A collection is one item with a defined shape.** A Given or Leaves item that covers several records links a field defining the collection: its members, how many and how each is named. The field lives in the artifact that holds the collection, beside its member's definitions, and needs no artifact of its own. Every declaration naming the collection reads that one definition, where prose standing in for it drifts between declarations, as "for each listed file".
 
@@ -52,7 +53,7 @@ The rules for a stage's opening line, its Contract and the hand-over to a dispat
 - **A same-agent bundle keeps one context.** `→` builds the linked section as a bundle of its own, which the current agent opens and follows; the target adds nothing to the bundle carrying the link. Link with `→` where the same agent follows a procedure kept out of its own bundle, with `⇉` where the work needs a fresh context, and with `↳` where it belongs inline.
 - **An authored node label carries the operator.** A diagram dispatch writes its mark in the node's label, as `(⇉ Write Decision Log)`, and the click line's tooltip carries only tags or the pick token `?`. In the bundle, the label keeps its mark exactly when its click targets a bundle file; a click targeting a local section has a plain label.
 - **A generated dispatch section has a plain name.** Named brief and Dispatch Pick headings have plain names; their contained bundle hand-off links retain the dispatch mark. The compiler renders this distinction from the authored dispatch link.
-- **The bundle is the hand-over.** A dispatch hands over the bundle its link names and the run values its Contract's Given lists, verbatim, with no added framing, limits or reply form.
+- **The bundle is the hand-over.** A dispatch hands over the bundle its link names and the inputs its Contract's Given lists, verbatim, with no added framing, limits or reply form.
 - **A dispatch earns its cost.** Each `⇉` is weighed against the work it hands on; where that work is negligible, the stage runs it inline as steps of its own.
 - **Parallel work is drawn as a fork and a join.** An unlabelled Mermaid fork bar and join bar, each linking the section that states its meaning, bound the flows that run at once, with one `⇉` dispatch per flow between them.
 - **The join's successor writes the shared record.** A fork branch may write its own output as its Contract declares. It hands its result or output path to the join in its answer. The step after the join writes any shared record from those results.
@@ -83,7 +84,7 @@ The rules for a stage's opening line, its Contract and the hand-over to a dispat
 ### Paths
 
 - **Executable paths use the installed skill.** `pf` leaves non-Markdown resource paths as authored. Resolve executables supplied by the skill against one canonical binding for its installed folder. Use absolute input and output file paths. State the working directory when it resolves a path. A `pf` entry selector names a document relative to its invocation directory. Verify execution from a fresh bundle folder.
-- **Machine-specific paths stay in supplied inputs.** A machine's installation paths are supplied inputs, not source prose.
+- **Machine-specific paths come from the run's bindings.** An installation path fixed at the entry is a setting. A path determined during the run is a runtime input.
 
 ## Contract Rules
 
